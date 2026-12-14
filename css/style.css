@@ -493,6 +493,9 @@ main:focus,main:focus-visible{outline:none;box-shadow:none}   /* Sprungziel – 
 .exp-list{list-style:none;display:flex;flex-direction:column;gap:clamp(12px,1.3vw,18px);font-size:clamp(15px,1.15vw,17px)}
 .exp-list li{position:relative;padding-left:26px}
 .exp-list li::before{content:"";position:absolute;left:0;top:.45em;width:10px;height:10px;border-radius:50%;background:var(--bright-yellow)}
+.exp-list li{display:grid;grid-template-columns:7.4em 1fr;column-gap:.5em}   /* Zeitraum als eigene Spalte, Umbrüche bleiben rechts davon */
+.exp-year{color:#6b6b6b;font-variant-numeric:tabular-nums}
+@media (max-width:560px){.exp-list li{grid-template-columns:1fr}.exp-year{font-size:.9em;margin-bottom:2px}}   /* Handy: Zeitraum über dem Titel */
 /* Stationen mit Case Study: verlinkt, Pfeil rückt beim Hover nach rechts */
 .exp-link{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}   /* dezent wie die Links im Footer */
 .exp-link:hover,.exp-link:focus-visible{text-decoration-thickness:2px}

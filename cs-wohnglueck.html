@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title data-i18n="meta.wg.title">Wohnglueck.de | UX/UI Design &amp; Research – Susann Gebert</title>
+<meta name="description" content="Wohnglueck.de Case Study: ein vereinfachter Registrierungsflow, ein KI-Agent für UX-Findings und eine neu konzipierte C2B-Journey." data-i18n-content="meta.wg.desc">
+<link rel="canonical" href="https://susanngebert.com/cs-wohnglueck.html">
+<!-- Social Sharing: Open Graph & Twitter Card. Die Texte wechseln mit der Sprache (js/i18n.js, "meta.*").
+     Vorschaubild: images/og-image.jpg (Porträt, 1200 × 630 px – das Format, das LinkedIn & Co. erwarten). -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Susann Gebert">
+<meta property="og:locale" content="de_DE" data-i18n-content="meta.locale">
+<meta property="og:url" content="https://susanngebert.com/cs-wohnglueck.html">
+<meta property="og:title" content="Wohnglueck.de | UX/UI Design &amp; Research – Susann Gebert" data-i18n-content="meta.wg.title">
+<meta property="og:description" content="Wohnglueck.de Case Study: ein vereinfachter Registrierungsflow, ein KI-Agent für UX-Findings und eine neu konzipierte C2B-Journey." data-i18n-content="meta.wg.desc">
+<meta property="og:image" content="https://susanngebert.com/images/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Porträt von Susann Gebert" data-i18n-content="meta.image.alt">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Wohnglueck.de | UX/UI Design &amp; Research – Susann Gebert" data-i18n-content="meta.wg.title">
+<meta name="twitter:description" content="Wohnglueck.de Case Study: ein vereinfachter Registrierungsflow, ein KI-Agent für UX-Findings und eine neu konzipierte C2B-Journey." data-i18n-content="meta.wg.desc">
+<meta name="twitter:image" content="https://susanngebert.com/images/og-image.jpg">
+<meta name="twitter:image:alt" content="Porträt von Susann Gebert" data-i18n-content="meta.image.alt">
+<link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="favicon.ico?v=2" sizes="48x48">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css?v=213">
+<!-- Besucherstatistik: Umami (ohne Cookies), zählt nur auf susanngebert.com -->
+<script defer src="https://cloud.umami.is/script.js" data-website-id="f222214b-0634-4848-a78e-f9d0a3985930" data-domains="susanngebert.com"></script>
+</head>
+<body>
+<!-- Tastatur: erster Tab-Stopp, springt direkt zum Inhalt -->
+<a class="skip-link" href="#main"><span data-only="de">Zum Inhalt springen</span><span data-only="en">Skip to content</span></a>
+
+<!-- ================= HEADER ================= -->
+<header class="topbar">
+  <div class="wrap">
+    <a class="logo" href="/">SUSANN</a>
+    <div class="meta">
+      <div class="lang" data-active="de">
+        <button class="lang-toggle" type="button" aria-expanded="false" aria-controls="lang-menu" aria-label="Sprache wählen / Choose language">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.7 3.9 5.9 3.9 9.5s-1.3 6.8-3.9 9.5M12 2.5C9.4 5.2 8.1 8.4 8.1 12s1.3 6.8 3.9 9.5"/></svg>
+        </button>
+        <div class="lang-menu" id="lang-menu" hidden>
+          <button type="button" data-lang="de" aria-pressed="true">DE</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+      <a class="meta-link btn-view" href="contact.html" data-i18n="nav.contact">Kontakt</a>
+      <button class="burger" type="button" aria-controls="menu" aria-expanded="false" data-i18n-aria="nav.open" aria-label="Menü öffnen">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!--
+  Texte: Jeder Absatz steht zweimal im Code – einmal mit data-only="de", einmal mit data-only="en".
+  Es wird immer nur die Version der gewählten Sprache angezeigt.
+
+-->
+
+<main id="main" tabindex="-1" class="cs cs-wg">
+  <!--
+    Wohnglueck.de – Case Study zur Registrierung.
+    Die Screens (.wg-screen) sind im Code nachgebaut und zeigen nur Beispieldaten (keine echten Adressen, Namen oder Partner).
+  -->
+
+  <!-- ================= 01 HERO ================= -->
+  <section class="cs-hero">
+    <div class="wrap">
+      <img class="cs-img cs-hero-img" src="images/wohnglueck-hero.webp" width="2000" height="1500" alt="Wohnglueck.de-Startseite auf einem Laptop" data-i18n-alt="wg.hero">
+    </div>
+
+    <div class="cs-hero-head">
+    <span class="tri-down cs-hero-tri" aria-hidden="true"></span>
+    <div class="wrap cs-hero-text">
+      <h1 class="cs-title">
+        <span data-only="de">Wohnglueck.de: UX von der ersten Beobachtung bis zur Design-QA</span>
+        <span data-only="en">Wohnglueck.de: UX from the first observation to design QA</span>
+      </h1>
+      <p class="cs-lead" data-only="de">Ein Einblick in drei meiner Projekte während meiner Zeit bei Wohnglueck.de, einer Immobilienplattform: eine einfachere Registrierung, ein KI-Agent für UX-Findings und eine neu konzipierte Service-Journey.</p>
+      <p class="cs-lead" data-only="en">A look at three of my projects from my time at Wohnglueck.de, a property platform: a simpler sign-up, an AI agent for UX findings and a redesigned service journey.</p>
+
+      <dl class="cs-facts">
+        <div>
+          <dt><span data-only="de">Rolle</span><span data-only="en">Role</span></dt>
+          <dd><span data-only="de">UX/UI Designerin mit Schwerpunkt UX-Qualität · Research, Konzept, Prototyp, Übergabe und Design-QA</span><span data-only="en">UX/UI Designer with a focus on UX quality · Research, concept, prototype, handover and design QA</span></dd>
+        </div>
+        <div>
+          <dt>Team</dt>
+          <dd><span data-only="de">Growth-Marketing-Expertin, zweite UX/UI-Designerin, Produktmanagement, Entwicklung</span><span data-only="en">Growth marketing expert, second UX/UI designer, product management, development</span></dd>
+        </div>
+        <div>
+          <dt><span data-only="de">Zeitraum</span><span data-only="en">Timeline</span></dt>
+          <dd>2025 – 2026</dd>
+        </div>
+        <div>
+          <dt><span data-only="de">Ergebnis</span><span data-only="en">Result</span></dt>
+          <dd><span data-only="de">Registrierung: rund 8 % weniger Drop-offs, Vorher-Nachher-Vergleich in GA4</span><span data-only="en">Sign-up: around 8% fewer drop-offs, before-and-after comparison in GA4</span></dd>
+        </div>
+      </dl>
+
+      <!-- ================= AGENDA (Sprungmarken zu den Projekten) ================= -->
+      <nav class="wg-agenda" id="projekte" aria-label="Projekte auf dieser Seite" data-i18n-aria="wg.agenda">
+        <a href="#registrierung"><span class="wg-ag-no">1</span><span class="wg-ag-txt"><b><span data-only="de">Registrierungsflow</span><span data-only="en">Sign-up flow</span></b><span data-only="de">Aus drei Klicks wird einer</span><span data-only="en">Three clicks become one</span></span><span class="wg-ag-arrow" aria-hidden="true">↓</span></a>
+        <a href="#ki-agent"><span class="wg-ag-no">2</span><span class="wg-ag-txt"><b><span data-only="de">KI-Agent</span><span data-only="en">AI agent</span></b><span data-only="de">UX-Findings einheitlich bewerten</span><span data-only="en">Rating UX findings consistently</span></span><span class="wg-ag-arrow" aria-hidden="true">↓</span></a>
+        <a href="#c2b"><span class="wg-ag-no">3</span><span class="wg-ag-txt"><b><span data-only="de">C2B-Journey</span><span data-only="en">C2B journey</span></b><span data-only="de">Eine Service-Journey, neu konzipiert</span><span data-only="en">A service journey, redesigned</span></span><span class="wg-ag-arrow" aria-hidden="true">↓</span></a>
+      </nav>
+
+      <!-- ================= WEITERE TÄTIGKEITEN ================= -->
+      <section class="wg-more">
+        <h2><span data-only="de">Was ich sonst noch gemacht habe</span><span data-only="en">What else I worked on</span></h2>
+        <dl>
+          <div><dt><span data-only="de">Research &amp; UX-Audit</span><span data-only="en">Research &amp; UX audit</span></dt><dd><span data-only="de">Usability-Tests moderiert, ausgewertet und Hypothesen mit GA4-Daten abgeglichen. Rund 150 Findings aus Tests und Audits nach Schweregrad geordnet, rund 50 Maßnahmen wurden umgesetzt. Dabei habe ich auch die Barrierefreiheit der Website geprüft: Kontraste, Alt-Texte, Tastaturbedienung und Nutzung mit Screenreader.</span><span data-only="en">Moderated and evaluated usability tests and checked hypotheses against GA4 data. Sorted around 150 findings from tests and audits by severity; around 50 measures were implemented. I also checked the website’s accessibility: contrast, alt text, keyboard operation and use with a screen reader.</span></dd></div>
+          <div><dt><span data-only="de">Übergabe &amp; Qualitätssicherung</span><span data-only="en">Handover &amp; quality assurance</span></dt><dd><span data-only="de">Jira-Tickets und Figma-Annotationen aus Nutzersicht geschrieben: Was möchte die Person erreichen, und was hindert sie daran? Umsetzungen geprüft und erst freigegeben, wenn alles stimmte. Dazu kamen Testfälle, von denen die Entwicklung 15 in Playwright automatisiert hat, und monatliche Release-Tests.</span><span data-only="en">Wrote Jira tickets and Figma annotations from the user’s point of view: what does the person want to achieve, and what is stopping them? Reviewed implementations and only approved them once everything was right. I also wrote test cases, 15 of which development automated in Playwright, and ran monthly release tests.</span></dd></div>
+          <div><dt><span data-only="de">Workshops &amp; Priorisierung</span><span data-only="en">Workshops &amp; prioritisation</span></dt><dd><span data-only="de">In regelmäßigen Jour fixes mit dem Produktmanagement Ideen entwickelt und Prioritäten festgelegt. Workshops mit Produktmanagement und zweiter UX/UI-Designerin habe ich im Wechsel mit dem Produktmanager vorbereitet und geleitet.</span><span data-only="en">Developed ideas and set priorities in regular meetings with product management. The product manager and I took turns preparing and leading workshops with the second UX/UI designer.</span></dd></div>
+          <div><dt><span data-only="de">Marke &amp; Marketing</span><span data-only="en">Brand &amp; marketing</span></dt><dd><span data-only="de">Vor allem zu Beginn Grafiken für das Marketing gestaltet, zum Beispiel ein Willkommenspaket für neue Makler:innen. Später kam ein Konzept für die Fehlerseiten dazu: Sie wirkten teils sehr technisch und konnten eher verunsichern, als Vertrauen zu schaffen. Meine Idee war, dort Homie aufzugreifen, das Häuschen aus dem Logo, mit passenden neuen Motiven der Grafikerin.</span><span data-only="en">Designed graphics for the marketing team, especially early on, such as a welcome pack for new estate agents. Later, I worked out a concept for the error pages: some looked very technical and could unsettle people rather than build trust. My idea was to feature Homie, the little house from the logo, with new matching illustrations by the graphic designer.</span></dd></div>
+        </dl>
+      </section>
+    </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJEKT 1: REGISTRIERUNG ================= -->
+  <div class="wrap">
+    <header class="wg-proj" id="registrierung">
+      <div class="wg-proj-top"><p class="wg-proj-no"><span data-only="de">Projekt 1</span><span data-only="en">Project 1</span></p><a class="wg-back" href="#projekte"><span data-only="de">↑ Projektauswahl</span><span data-only="en">↑ Project selection</span></a></div>
+      <h2><span data-only="de">Registrierungsflow: Der Klick nach dem Ziel</span><span data-only="en">Sign-up flow: The click after the finish line</span></h2>
+      <p class="wg-proj-sub" data-only="de">Wie aus einer Registrierung mit zu vielen Bestätigungen ein klarer Abschluss wurde. Schrittweise live ab Sommer 2026.</p>
+      <p class="wg-proj-sub" data-only="en">How a sign-up with too many confirmations got a clear ending. Rolled out step by step from summer 2026.</p>
+    </header>
+      <!-- ================= 02 AUSGANGSLAGE ================= -->
+      <div class="cs-challenge" data-scribble="hover">
+        <p class="cs-eyebrow"><span data-only="de">Ausgangslage</span><span data-only="en">Starting point</span></p>
+        <h2><span data-only="de">Fast registriert ist nicht registriert</span><span data-only="en">Almost signed up is not signed up</span></h2>
+        <p data-only="de">Auf Wohnglueck.de suchen Menschen nach Immobilien, speichern Suchaufträge und stellen Anfragen. Für vieles davon brauchen sie ein Konto.</p>
+        <p data-only="en">On Wohnglueck.de, people look for property, save searches and send enquiries. For much of that, they need an account.</p>
+        <p data-only="de">Der Weg dorthin war länger, als er sein musste: <b>Nach dem Formular folgten drei weitere Klicks, bis das Konto wirklich stand.</b></p>
+        <p data-only="en">Getting there took longer than it had to: <b>after the form, it took three more clicks until the account really existed.</b></p>
+      </div>
+  </div>
+
+  <div class="cs-col">
+    <!-- ================= 03 RESEARCH ================= -->
+    <section class="cs-sec">
+      <p class="cs-eyebrow">Research</p>
+      <h2><span data-only="de">Was Menschen aufhielt</span><span data-only="en">What held people back</span></h2>
+      <p data-only="de">Ich habe Usability-Tests moderiert, beobachtet und gemeinsam mit einer Kollegin aus dem Growth Marketing ausgewertet. Dazu kamen ein UX-Audit, Nutzungsdaten aus GA4 und Rückmeldungen aus dem Support.</p>
+      <p data-only="en">I moderated and observed usability tests and evaluated them together with a colleague from growth marketing. A UX audit, usage data from GA4 and feedback from customer support completed the picture.</p>
+
+      <figure class="cs-fig wg-art">
+        <div class="wg-art-scroll" tabindex="0" role="group" data-i18n-aria="wg.journey" aria-label="User Flow aus dem UX-Audit: Vom Anmeldeformular führt der Weg zur Registrierung über Formular, E-Mail-Verifizierung, „Weiter“, „Code verifizieren“ und „Registrierung abschließen“"><img class="cs-img" src="images/wg-journey.webp" width="1600" height="1468" loading="lazy" alt="User Flow aus dem UX-Audit: Vom Anmeldeformular führt der Weg zur Registrierung über Formular, E-Mail-Verifizierung, „Weiter“, „Code verifizieren“ und „Registrierung abschließen“" data-i18n-alt="wg.journey"></div>
+        <figcaption><span data-only="de">Ausschnitt aus meinem UX-Audit: der alte Weg zum Konto. Grün sind die Aktionen, die Nutzer selbst auslösen mussten.</span><span data-only="en">Excerpt from my UX audit (in German): the old path to an account. Green marks the actions people had to trigger themselves.</span></figcaption>
+      </figure>
+
+      <div class="wg-finds">
+        <div>
+          <h3><span data-only="de">Der Abschluss war unklar</span><span data-only="en">The ending was unclear</span></h3>
+          <p data-only="de">Nach der Code-Eingabe musste man noch „Registrierung abschließen“ klicken. Eine Testperson hielt sich da längst für registriert.</p>
+          <p data-only="en">After entering the code, people still had to click “Complete registration”. One participant thought they had signed up long before that.</p>
+        </div>
+        <div>
+          <h3><span data-only="de">Der Code landete am falschen Ort</span><span data-only="en">The code ended up in the wrong place</span></h3>
+          <p data-only="de">Laut Support schickten viele ihn per E-Mail zurück, statt ihn einzugeben.</p>
+          <p data-only="en">According to support, many people emailed it back instead of entering it.</p>
+        </div>
+        <div>
+          <h3><span data-only="de">Fehler blieben unbemerkt</span><span data-only="en">Errors went unnoticed</span></h3>
+          <p data-only="de">Eine Person übersah den Hinweis, dass ihre Passwörter nicht übereinstimmten. Für einen Umbau war mir das zu wenig, Kontrast und Hierarchie der Meldung haben wir aber noch einmal geprüft.</p>
+          <p data-only="en">One person missed the message that their passwords did not match. That was not enough for me to justify a redesign, but we took another look at the contrast and hierarchy of the message.</p>
+        </div>
+        <div>
+          <h3><span data-only="de">„Mein Konto“ passte nicht</span><span data-only="en">“My account” did not fit</span></h3>
+          <p data-only="de">„Oben steht ‚Mein Konto‘, aber ich habe doch noch keins.“</p>
+          <p data-only="en">“It says ‘My account’ at the top, but I don’t have one yet.”</p>
+        </div>
+      </div>
+
+      <figure class="cs-fig wg-art">
+        <div class="wg-art-scroll" tabindex="0" role="group" data-i18n-aria="wg.findings" aria-label="Boardausschnitt: Das Zitat „Ich dachte ich bin mit der Verifizierung schon registriert“ und eine Audit-Beobachtung führen mit Pfeilen zur Lösung, Verifizierung und Registrierung zu vereinen"><img class="cs-img" src="images/wg-findings.webp" width="1488" height="1218" loading="lazy" alt="Boardausschnitt: Das Zitat „Ich dachte ich bin mit der Verifizierung schon registriert“ und eine Audit-Beobachtung führen mit Pfeilen zur Lösung, Verifizierung und Registrierung zu vereinen" data-i18n-alt="wg.findings"></div>
+        <figcaption><span data-only="de">Ausschnitt aus meinem Board: vom Testzitat (gelb) und der Audit-Beobachtung (rosa) zur Lösung (grün).</span><span data-only="en">Excerpt from my board (in German): from the test quote (yellow) and the audit observation (pink) to the solution (green).</span></figcaption>
+      </figure>
+    </section>
+
+    <!-- ================= 04 ENTSCHEIDUNG 1 ================= -->
+    <section class="cs-sec">
+      <p class="cs-eyebrow"><span data-only="de">Entscheidung 1</span><span data-only="en">Decision 1</span></p>
+      <h2><span data-only="de">Aus drei Klicks wird einer</span><span data-only="en">Three clicks become one</span></h2>
+      <p data-only="de">Code bestätigen und Registrierung abschließen sind jetzt eine Handlung. Danach folgt eine eindeutige Meldung: Registrierung erfolgreich. Ein Hinweis auf den Spam-Ordner hilft, wenn die E-Mail nicht ankommt.</p>
+      <p data-only="en">Confirming the code and completing the registration are now a single action. A clear message follows: registration successful. A note about the spam folder helps when the email does not arrive.</p>
+
+      <figure class="cs-fig wg-flow">
+        <p class="wg-row-head"><span class="wg-tag"><span data-only="de">Vorher</span><span data-only="en">Before</span></span> <span data-only="de">Nach dem Formular: drei Klicks</span><span data-only="en">After the form: three clicks</span></p>
+        <ol class="wg-row">
+          <li>
+            <div class="wg-screen" lang="de" aria-hidden="true"><div class="wg-modal">
+              <span class="wg-x">×</span>
+              <p>Zum Schutz von dir und anderen Nutzenden möchten wir sicherstellen, dass du es wirklich bist. Dazu bitten wir dich, deine E-Mail-Adresse zu verifizieren.</p>
+              <span class="wg-btn">Weiter</span>
+            </div></div>
+            <p><b><span data-only="de">1. Hinweis lesen</span><span data-only="en">1. Read a notice</span></b> <span data-only="de">Klick auf „Weiter“</span><span data-only="en">Click “Next”</span></p>
+          </li>
+          <li>
+            <div class="wg-screen" lang="de" aria-hidden="true"><div class="wg-modal">
+              <span class="wg-x">×</span>
+              <p>Code gesendet an <b>anna@beispiel.de</b><br>Bitte gib hier den Code ein:</p>
+              <span class="wg-field">Verifizierungscode *</span>
+              <span class="wg-btn">Code verifizieren</span>
+            </div></div>
+            <p><b><span data-only="de">2. Code eingeben</span><span data-only="en">2. Enter the code</span></b> <span data-only="de">Klick auf „Code verifizieren“</span><span data-only="en">Click “Verify code”</span></p>
+          </li>
+          <li class="is-extra">
+            <div class="wg-screen" lang="de" aria-hidden="true"><div class="wg-modal">
+              <span class="wg-x">×</span>
+              <p><b>Deine Verifizierung war erfolgreich!</b><br>Du kannst dich nun registrieren.</p>
+              <span class="wg-btn">Registrierung abschließen</span>
+            </div></div>
+            <p><b><span data-only="de">3. Noch einmal abschließen</span><span data-only="en">3. Complete it once more</span></b> <span data-only="de">Der Klick nach dem gefühlten Ziel</span><span data-only="en">The click after the perceived finish line</span></p>
+          </li>
+        </ol>
+
+        <p class="wg-row-head"><span class="wg-tag is-new"><span data-only="de">Nachher</span><span data-only="en">After</span></span> <span data-only="de">Nach dem Formular: ein Klick</span><span data-only="en">After the form: one click</span></p>
+        <ol class="wg-row wg-row-new">
+          <li>
+            <div class="wg-screen" lang="de" aria-hidden="true"><div class="wg-modal">
+              <span class="wg-x">×</span>
+              <p>Wir haben dir eine E-Mail an <b>anna@beispiel.de</b> gesendet. Um deine Registrierung abzuschließen, gib bitte den 6‑stelligen Code ein.</p>
+              <span class="wg-acc">Warum verifizieren? <i></i></span>
+              <span class="wg-field">Code</span>
+              <p class="wg-hint">E-Mail nicht erhalten? Schau auch im Spam-Ordner nach oder lass sie <u>erneut senden</u>.</p>
+              <span class="wg-btn">Registrieren</span>
+            </div></div>
+            <p><b><span data-only="de">1. Code eingeben und registrieren</span><span data-only="en">1. Enter the code and sign up</span></b> <span data-only="de">Die Erklärung ist im selben Schritt aufklappbar</span><span data-only="en">The explanation expands within the same step</span></p>
+          </li>
+          <li>
+            <div class="wg-screen" lang="de" aria-hidden="true"><div class="wg-modal wg-done">
+              <span class="wg-x">×</span>
+              <svg viewBox="0 0 48 48" fill="none" stroke="#1E7B34" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="20"/><path d="M15 25l6.5 6.5L33.5 18"/></svg>
+              <p>Registrierung erfolgreich</p>
+              <span class="wg-btn">Schließen</span>
+            </div></div>
+            <p><b><span data-only="de">Fertig</span><span data-only="en">Done</span></b> <span data-only="de">Das Konto steht, die Person ist angemeldet</span><span data-only="en">The account exists and the person is signed in</span></p>
+          </li>
+        </ol>
+        <figcaption><span data-only="de">Vereinfacht nachgebaute Screens mit Beispieldaten.</span><span data-only="en">Simplified recreations of the German screens with sample data.</span></figcaption>
+      </figure>
+    </section>
+
+    <!-- ================= 05 ENTSCHEIDUNG 2 ================= -->
+    <section class="cs-sec">
+      <p class="cs-eyebrow"><span data-only="de">Entscheidung 2</span><span data-only="en">Decision 2</span></p>
+      <h2><span data-only="de">Einladen statt ausschließen</span><span data-only="en">Inviting instead of excluding</span></h2>
+      <p data-only="de">„Mein Konto“ spricht Menschen an, die schon dazugehören. Wer neu ist, fühlt sich davon eher ausgeschlossen. Außerdem sah der Button immer gleich aus, ob angemeldet oder nicht. Wer seinen Status wissen wollte, musste sich erst weiterklicken.</p>
+      <p data-only="de">In der Navigation steht deshalb jetzt „Anmelden“. Wer eingeloggt ist, wird persönlich begrüßt und erkennt seinen Status sofort. Diese Änderung ging rund zwei Wochen nach dem neuen Ablauf live.</p>
+      <p data-only="en">“My account” speaks to people who already belong. If you are new, it can make you feel left out. The button also looked the same whether you were signed in or not. Anyone who wanted to know their status had to click further to find out.</p>
+      <p data-only="en">That is why the navigation now says “Sign in”. Anyone who is signed in gets a personal greeting and sees their status right away. This change went live around two weeks after the new flow.</p>
+
+      <figure class="cs-fig">
+        <div class="wg-navs">
+          <div><span class="wg-tag"><span data-only="de">Vorher, an- und abgemeldet</span><span data-only="en">Before, signed in and out</span></span><div class="wg-nav" lang="de" aria-hidden="true"><b>Wohnglück</b><span class="wg-btn">Mein Konto</span></div><p><span data-only="de">In beiden Zuständen gleich: „Mein Konto“</span><span data-only="en">The same in both states: “My account”</span></p></div>
+          <div><span class="wg-tag is-new"><span data-only="de">Nachher, abgemeldet</span><span data-only="en">After, signed out</span></span><div class="wg-nav" lang="de" aria-hidden="true"><b>Wohnglück</b><span class="wg-btn is-navy">Anmelden</span></div><p><span data-only="de">Zeigt, was möglich ist: „Anmelden“</span><span data-only="en">Shows what is possible: “Sign in”</span></p></div>
+          <div><span class="wg-tag is-new"><span data-only="de">Nachher, angemeldet</span><span data-only="en">After, signed in</span></span><div class="wg-nav" lang="de" aria-hidden="true"><b>Wohnglück</b><span class="wg-user">Hallo, Anna Muster</span></div><p><span data-only="de">Persönliche Begrüßung statt Rätselraten</span><span data-only="en">A personal greeting instead of guesswork</span></p></div>
+        </div>
+        <figcaption><span data-only="de">Schematische Darstellung mit Beispielnamen.</span><span data-only="en">Schematic view with a sample name.</span></figcaption>
+      </figure>
+    </section>
+
+    <!-- ================= 06 ENTSCHEIDUNG 3 ================= -->
+    <section class="cs-sec">
+      <p class="cs-eyebrow"><span data-only="de">Entscheidung 3</span><span data-only="en">Decision 3</span></p>
+      <h2><span data-only="de">Erst der Nutzen, dann das Konto</span><span data-only="en">Value first, account second</span></h2>
+      <p data-only="de">Eine Immobilie lässt sich weiterhin als Gast anfragen. Danach können Nutzer ihre bereits eingegebenen Daten speichern und ein Konto anlegen. So kommt das Angebot in dem Moment, in dem es einen Vorteil bringt.</p>
+      <p data-only="en">People can still enquire about a property as a guest. Afterwards, they can save the details they have already entered and create an account. The offer arrives at the moment it becomes useful.</p>
+
+      <figure class="cs-fig wg-flow">
+        <ol class="wg-row">
+          <li>
+            <div class="wg-screen" lang="de" aria-hidden="true"><div class="wg-modal">
+              <span class="wg-x">×</span>
+              <p><b>Anbieter kontaktieren</b></p>
+              <span class="wg-field is-filled">Anna Muster</span>
+              <span class="wg-field is-filled">anna@beispiel.de</span>
+              <span class="wg-field is-filled">Ich interessiere mich für die Immobilie.</span>
+              <span class="wg-btn">Anfrage senden</span>
+            </div></div>
+            <p><b><span data-only="de">1. Als Gast anfragen</span><span data-only="en">1. Enquire as a guest</span></b> <span data-only="de">Ganz ohne Konto</span><span data-only="en">No account needed</span></p>
+          </li>
+          <li>
+            <div class="wg-screen" lang="de" aria-hidden="true"><div class="wg-modal wg-done">
+              <span class="wg-x">×</span>
+              <svg viewBox="0 0 48 48" fill="none" stroke="#1E7B34" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="20"/><path d="M15 25l6.5 6.5L33.5 18"/></svg>
+              <p>Anfrage gesendet</p>
+              <p class="wg-hint">Möchtest du deine Daten für die nächste Anfrage speichern?</p>
+              <span class="wg-btn">Konto anlegen</span>
+            </div></div>
+            <p><b><span data-only="de">2. Angebot im passenden Moment</span><span data-only="en">2. An offer at the right moment</span></b> <span data-only="de">Erst nach der Anfrage</span><span data-only="en">Only after the enquiry</span></p>
+          </li>
+          <li>
+            <div class="wg-screen" lang="de" aria-hidden="true"><div class="wg-modal">
+              <span class="wg-x">×</span>
+              <p><b>Konto anlegen</b></p>
+              <span class="wg-field is-filled is-kept">Anna Muster</span>
+              <span class="wg-field is-filled is-kept">anna@beispiel.de</span>
+              <span class="wg-field">Passwort *</span>
+              <span class="wg-btn">Weiter</span>
+            </div></div>
+            <p><b><span data-only="de">3. Daten übernehmen</span><span data-only="en">3. Keep the details</span></b> <span data-only="de">Bereits Eingegebenes ist schon da</span><span data-only="en">What was entered is already there</span></p>
+          </li>
+        </ol>
+        <figcaption><span data-only="de">Vereinfachte, schematische Darstellung mit Beispieldaten.</span><span data-only="en">Simplified, schematic view with sample data.</span></figcaption>
+      </figure>
+    </section>
+
+    <!-- ================= 07 ZUSAMMENARBEIT ================= -->
+    <section class="cs-sec">
+      <h2><span data-only="de">Zusammenarbeit</span><span data-only="en">Collaboration</span></h2>
+      <p data-only="de">Die Erkenntnisse habe ich an die zweite UX/UI-Designerin weitergegeben. Gemeinsam haben wir die Lösung ausgearbeitet und in die Entwicklung begleitet.</p>
+      <p data-only="en">I passed the findings on to the second UX/UI designer. Together we worked out the solution and supported it through development.</p>
+    </section>
+  </div>
+
+  <!-- ================= 08 ERGEBNIS ================= -->
+  <section class="wrap cs-outcome-wrap">
+    <div class="cs-darkbox">
+      <div class="wg-result">
+        <p class="wg-num"><small><span data-only="de">rund</span><span data-only="en">around</span></small><span data-only="de">−8 %</span><span data-only="en">−8%</span></p>
+        <div>
+          <p class="cs-eyebrow"><span data-only="de">Ergebnis</span><span data-only="en">Outcome</span></p>
+          <h2><span data-only="de">Weniger Menschen steigen unterwegs aus</span><span data-only="en">Fewer people drop out along the way</span></h2>
+          <p data-only="de">In den zwei bis drei Monaten nach dem Launch gingen die Abbrüche bei begonnenen Registrierungen um rund 8 % zurück. Das zeigt der Vorher-Nachher-Vergleich in GA4: Betrachtet wurde, wie viele nach dem Öffnen des Formulars auch bis zum Abschluss kamen.</p>
+          <p data-only="en">In the two to three months after launch, drop-offs among people who had started signing up fell by around 8%. This comes from a before-and-after comparison in GA4, looking at how many people who opened the form also completed their registration.</p>
+          <p class="wg-note" data-only="de"><b>Einordnung:</b> Die Änderungen gingen kurz nacheinander live, einen A/B-Test gab es nicht. Der Rückgang lässt sich deshalb keiner einzelnen Maßnahme zuordnen.</p>
+          <p class="wg-note" data-only="en"><b>For context:</b> The changes went live shortly after one another, without an A/B test. The decrease can therefore not be attributed to any single measure.</p>
+        </div>
+      </div>
+      <div class="wg-learn">
+        <p class="cs-eyebrow"><span data-only="de">Was ich mitnehme</span><span data-only="en">What I take away</span></p>
+        <h2><span data-only="de">Kleine Veränderungen können viel bewirken</span><span data-only="en">Small changes can make a big difference</span></h2>
+        <p data-only="de">Ein Ablauf ist erst fertig, wenn Menschen merken, dass sie fertig sind. Und ein einzelnes Wort in der Navigation kann darüber entscheiden, ob sich jemand gemeint fühlt.</p>
+        <p data-only="en">A flow is only finished when people notice that they are finished. And a single word in the navigation can decide whether someone feels addressed.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJEKT 2: KI-AGENT ================= -->
+  <div class="wrap">
+    <header class="wg-proj" id="ki-agent">
+      <div class="wg-proj-top"><p class="wg-proj-no"><span data-only="de">Projekt 2</span><span data-only="en">Project 2</span></p><a class="wg-back" href="#projekte"><span data-only="de">↑ Projektauswahl</span><span data-only="en">↑ Project selection</span></a></div>
+      <h2><span data-only="de">KI-Agent: UX-Findings einheitlich bewerten</span><span data-only="en">AI agent: Rating UX findings consistently</span></h2>
+      <p class="wg-proj-sub" data-only="de">Gebaut in Langdock, gedacht für die tägliche Arbeit im Team.</p>
+      <p class="wg-proj-sub" data-only="en">Built in Langdock, designed for everyday work in the team.</p>
+    </header>
+  </div>
+  <div class="cs-col">
+    <section class="cs-sec wg-first">
+      <p class="cs-eyebrow"><span data-only="de">Der Auslöser</span><span data-only="en">The trigger</span></p>
+      <p data-only="de">Am Anfang stand eine Tabelle, die ich als Vorlage für das Team erstellt hatte. Zuerst habe ich dort meine eigenen Findings eingetragen, später kamen Kolleg:innen dazu. Damit wuchsen auch die Probleme: Es gab Dubletten, und jede Person bewertete etwas anders.</p>
+      <p data-only="de">So entstand meine Idee, die Arbeit mit einem Agenten einheitlicher und effizienter zu machen. In Langdock habe ich ihn so aufgebaut, dass er neue Findings mit der Tabelle abgleicht, sie UX-Prinzipien und Heuristiken zuordnet, den Schweregrad einschätzt und Maßnahmen vorschlägt.</p>
+      <p data-only="en">It started with a table I had created as a template for the team. At first I entered my own findings, later colleagues added theirs. The problems grew with it: there were duplicates, and everyone rated things a little differently.</p>
+      <p data-only="en">That gave me the idea of using an agent to make the work more consistent and efficient. I set it up in Langdock so that it compares new findings with the table, maps them to UX principles and heuristics, estimates their severity and suggests measures.</p>
+
+      <figure class="cs-fig">
+        <ol class="wg-agent">
+          <li><b><span data-only="de">Beobachtung</span><span data-only="en">Observation</span></b><span class="wg-bars" aria-hidden="true"><i style="width:90%"></i><i style="width:75%"></i><i style="width:82%"></i><i style="width:48%"></i></span><p><span data-only="de">Aus Test, Audit oder Alltag</span><span data-only="en">From a test, an audit or daily work</span></p></li>
+          <li class="is-ai"><b><span data-only="de">Vorschlag des Agenten</span><span data-only="en">Suggestion by the agent</span></b><span class="wg-chips"><em><span data-only="de">Dublette?</span><span data-only="en">Duplicate?</span></em><em><span data-only="de">Prinzip</span><span data-only="en">Principle</span></em><em><span data-only="de">Schweregrad</span><span data-only="en">Severity</span></em><em><span data-only="de">Maßnahme</span><span data-only="en">Measure</span></em></span><p><span data-only="de">Immer nach demselben Maßstab</span><span data-only="en">Always by the same standard</span></p></li>
+          <li><b><span data-only="de">Entscheidung im Team</span><span data-only="en">Decision by the team</span></b><span class="wg-bars is-ok" aria-hidden="true"><i style="width:82%"></i><i style="width:64%"></i></span><p><span data-only="de">Prüfen, anpassen, selbst eintragen</span><span data-only="en">Review, adjust, enter it yourself</span></p></li>
+        </ol>
+        <figcaption><span data-only="de">Abstrakte Darstellung des Ablaufs.</span><span data-only="en">Abstract illustration of the process.</span></figcaption>
+      </figure>
+
+      <p data-only="de"><b>Nachjustieren gehörte dazu.</b> Ein Produktmanager und ich haben die Ergebnisse geprüft. Vor allem der Schweregrad brauchte mehrere Durchläufe, bis die Einschätzung verlässlich war.</p>
+      <p data-only="en"><b>Fine-tuning was part of the job.</b> A product manager and I reviewed the results. Severity in particular took several rounds until the ratings were reliable.</p>
+      <p data-only="de"><b>Die Entscheidung bleibt beim Menschen.</b> Wer den Agenten nutzt, prüft seine Vorschläge und trägt sie selbst in die Liste ein.</p>
+      <p data-only="en"><b>The decision stays with people.</b> Whoever uses the agent reviews its suggestions and enters them into the list themselves.</p>
+
+      <p class="cs-eyebrow wg-eyebrow-next"><span data-only="de">Ergebnis</span><span data-only="en">Outcome</span></p>
+      <p data-only="de">Aus einer rein manuell gepflegten Tabelle wurde ein einheitlicher Ablauf: Der Agent weist auf mögliche Dubletten hin und bewertet jedes Finding nach demselben Maßstab.</p>
+      <p data-only="de">Hauptsächlich habe ich selbst damit gearbeitet, da UX-Qualität mein Schwerpunkt war. Der Agent stand aber auch dem Produktmanagement offen und wurde von mehreren im Team genutzt. Als nächster Schritt war geplant, das Eintragen nach einer Testphase vollständig zu automatisieren.</p>
+      <p data-only="en">A table maintained entirely by hand became a consistent process: the agent points out possible duplicates and rates every finding by the same standard.</p>
+      <p data-only="en">I was its main user, as UX quality was my focus. The agent was also open to product management, and several people on the team used it. The next step planned was to fully automate the entries after a trial period.</p>
+    </section>
+  </div>
+
+  <!-- ================= PROJEKT 3: C2B-JOURNEY ================= -->
+  <div class="wrap">
+    <header class="wg-proj" id="c2b">
+      <div class="wg-proj-top"><p class="wg-proj-no"><span data-only="de">Projekt 3</span><span data-only="en">Project 3</span></p><a class="wg-back" href="#projekte"><span data-only="de">↑ Projektauswahl</span><span data-only="en">↑ Project selection</span></a></div>
+      <h2><span data-only="de">C2B-Journey: Eine Service-Journey, neu konzipiert</span><span data-only="en">C2B journey: A service journey, redesigned</span></h2>
+      <p class="wg-proj-sub" data-only="de">Vom Research bis zum klickbaren Prototyp.</p>
+      <p class="wg-proj-sub" data-only="en">From research to a clickable prototype.</p>
+    </header>
+  </div>
+  <div class="cs-col">
+    <section class="cs-sec wg-first">
+      <p class="cs-eyebrow"><span data-only="de">Mein Beitrag</span><span data-only="en">My contribution</span></p>
+      <p data-only="de">Für eine Service-Journey, die Privatpersonen mit Partnerunternehmen verbindet, habe ich Research, Konzept und einen klickbaren Prototyp mit mehreren Varianten erarbeitet.</p>
+      <p data-only="en">For a service journey that connects private individuals with partner companies, I worked on the research, the concept and a clickable prototype with several variants.</p>
+      <p class="wg-conf" data-only="de">Screens und Ergebnisse sind derzeit vertraulich und deshalb hier nicht zu sehen.</p>
+      <p class="wg-conf" data-only="en">Screens and results are currently confidential and therefore not shown here.</p>
+    </section>
+  </div>
+
+  <!-- ================= NÄCHSTES PROJEKT ================= -->
+  <section class="wrap cs-next">
+    <div class="sec-head">
+      <h2><span data-only="de">nächstes Projekt</span><span data-only="en">next project</span></h2>
+      <span class="tri-down" aria-hidden="true"></span>
+    </div>
+    <div class="cs-col">
+      <h3 class="cs-next-title"><span data-only="de">Bewerbungsradar: Eine App, die die Jobsuche an einem Ort bündelt</span><span data-only="en">Bewerbungsradar: An app that brings the job search into one place</span></h3>
+      <a class="btn-view" href="cs-bewerbungsradar.html" data-i18n="cta.view">Ansehen</a>
+    </div>
+  </section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="wrap">
+    <div>
+      <div class="name">SUSANN</div>
+      <div class="role" data-i18n="hero.label">UX/UI &amp; Product Designerin</div>
+      <ul class="small footer-nav">
+        <li><a href="about.html" data-i18n="footer.about">Über mich</a></li>
+        <li><a href="contact.html" data-i18n="footer.contact">Kontakt</a></li>
+      </ul>
+      <div class="social">
+        <a href="https://medium.com/@susann.gebert" target="_blank" rel="noopener" data-umami-event="Medium-Klick" aria-label="Medium">
+          <svg viewBox="0 0 24 24"><path d="M2 5.5h3.6l6.4 12.2L17.9 5.5H22v1.2l-1.6 1.5v9.6l1.6 1.5v1.2h-6.4v-1.2l1.6-1.5V9.9l-5 10.1h-.8L6 9.4v7.9l2 2.2v1.2H2v-1.2l2-2.2V8.3L2 6.7z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/susann-gebert-11679b240" target="_blank" rel="noopener" data-umami-event="LinkedIn-Klick" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24"><path d="M3 3h18v18H3zm4.2 7.3v7.5h2.4v-7.5zm1.2-3.8a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8zm3.1 3.8v7.5h2.4v-3.9c0-1 .2-2 1.5-2s1.3 1.2 1.3 2.1v3.8H19v-4.3c0-2.1-.5-3.7-2.9-3.7-1.2 0-2 .6-2.3 1.2v-1z" fill-rule="evenodd"/></svg>
+        </a>
+      </div>
+    </div>
+    <div>
+      <h2 data-i18n="projects.title">Projekte</h2>
+      <ul class="small">
+        <li><a href="cs-wohnglueck.html" aria-current="page">Wohnglueck.de</a></li>
+        <li><a href="cs-bewerbungsradar.html">Bewerbungsradar</a></li>
+        <li><a href="cs-nexio.html">Nexio Fleet</a></li>
+        <li><a href="ecomex.html">ecomex Business Academy</a></li>
+        <li><a href="cs-e-commerce.html">Nebulite Collection</a></li>
+        <li><a href="visual-brand-work.html">Visual &amp; Brand Work</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-legal">
+    <span>© 2026 Susann Gebert</span>
+    <a href="impressum.html" data-i18n="footer.imprint">Impressum</a>
+    <a href="datenschutz.html" data-i18n="footer.privacy">Datenschutz</a>
+  </div>
+</footer>
+
+<!-- ================= BURGER-MENÜ ================= -->
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Navigation">
+  <svg class="menu-deco" viewBox="0 0 1280 728" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g fill="none" stroke="rgba(255,255,255,.35)" stroke-width="3">
+      <circle cx="205" cy="200" r="580"/>
+      <circle cx="165" cy="284" r="110"/>
+      <polygon points="876,622 928,622 902,666"/>
+    </g>
+    <circle cx="218" cy="315" r="20" fill="rgba(255,255,255,.35)"/>
+    <defs>
+      <pattern id="dotp" width="36" height="36" patternUnits="userSpaceOnUse">
+        <circle cx="12" cy="12" r="6" fill="rgba(255,255,255,.35)"/>
+      </pattern>
+    </defs>
+    <rect x="0" y="433" width="144" height="236" fill="url(#dotp)"/>
+  </svg>
+  <div class="menu-top">
+    <a class="menu-logo" href="/">SUSANN</a>
+    <button class="menu-close" type="button">
+      <span data-i18n="nav.close">Schließen</span>
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 4l32 32M36 4L4 36" stroke="#1D1D1D" stroke-width="3.5"/></svg>
+    </button>
+  </div>
+  <nav class="menu-nav">
+    <div class="menu-row">
+      <a href="/"><span class="menu-no" aria-hidden="true">01</span><span data-i18n="menu.home">Home</span></a>
+      <a href="all-projects.html"><span class="menu-no" aria-hidden="true">02</span><span data-i18n="menu.work">Projekte</span></a>
+    </div>
+    <div class="menu-row">
+      <a href="visual-brand-work.html"><span class="menu-no" aria-hidden="true">03</span><span data-i18n="menu.visual">Visual &amp; Brand Work</span></a>
+    </div>
+    <div class="menu-row">
+      <a href="about.html"><span class="menu-no" aria-hidden="true">04</span><span data-i18n="menu.about">Über mich</span></a>
+      <a href="contact.html"><span class="menu-no" aria-hidden="true">05</span><span data-i18n="menu.contact">Kontakt</span></a>
+    </div>
+  </nav>
+</div>
+
+<script src="js/i18n.js?v=210"></script>
+<script src="js/main.js?v=147"></script>
+<script src="js/case.js?v=140"></script>
+<script src="js/scribble.js?v=3"></script>
+</body>
+</html>

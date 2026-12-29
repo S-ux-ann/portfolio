@@ -1113,3 +1113,105 @@ ol.cs-list li::marker{font-weight:700;color:var(--light-black)}
 @media (max-width:560px){
   .rd-hands{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 }
+
+/* =========================================================
+   WOHNGLUECK.DE (cs-wohnglueck.html) – nachgebaute Screens im Code, nur Beispieldaten
+   ========================================================= */
+.cs-wg{--wg-red:#D9004C;--wg-navy:#123F63}
+/* Agenda: Sprungmarken zu den drei Projekten */
+.wg-agenda{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.4vw,20px);margin-top:clamp(28px,3vw,48px)}
+.wg-agenda a{display:flex;align-items:flex-start;gap:14px;padding:clamp(16px,1.6vw,24px);border-radius:var(--radius);background:var(--light-black);color:var(--white);text-decoration:none;transition:background .2s}
+.wg-agenda a:hover{background:#333}
+.wg-ag-no{font-weight:800;font-size:clamp(30px,2.8vw,42px);line-height:1;color:var(--bright-yellow)}
+.wg-ag-txt{flex:1;font-size:clamp(14px,1.05vw,16px);line-height:1.45}
+.wg-ag-txt b{display:block;font-size:clamp(17px,1.4vw,20px);line-height:1.3;margin-bottom:4px}
+.wg-ag-arrow{color:var(--bright-yellow);font-weight:700;transition:transform .2s}
+.wg-agenda a:hover .wg-ag-arrow{transform:translateY(4px)}
+/* Weitere Tätigkeiten */
+.wg-more{margin-top:clamp(28px,3vw,48px)}
+.wg-more h2{font-weight:700;font-size:clamp(18px,1.7vw,25px);margin-bottom:clamp(14px,1.4vw,20px)}
+.wg-more dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,2.4vw,36px) clamp(16px,2vw,32px)}
+.wg-more dt{font-weight:700;font-size:clamp(15px,1.2vw,18px);margin-bottom:4px}
+.wg-more dd{font-size:clamp(14px,1.05vw,16px);line-height:1.55}
+/* Projektkopf innerhalb der Seite */
+.wg-proj{margin-top:clamp(72px,9vw,140px);padding-top:clamp(18px,2vw,28px);border-top:var(--line-sec) solid var(--bright-yellow)}
+.wg-proj-no{display:inline-block;background:var(--bright-yellow);border-radius:4px;padding:3px 10px;font-size:14px;font-weight:700}
+.wg-proj-top{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.wg-back{font-size:14px;font-weight:700;padding:6px 0;text-decoration:none}
+.wg-back:hover{text-decoration:underline;text-underline-offset:3px}
+.wg-proj h2{font-weight:700;font-size:clamp(24px,2.5vw,36px);line-height:1.25;margin-top:12px}
+.wg-proj-sub{font-size:clamp(16px,1.3vw,20px);margin-top:10px}
+.cs-sec.wg-first{padding-top:clamp(24px,2.6vw,40px)}
+.cs-sec .wg-conf{color:#5C5C5C;padding-left:16px;border-left:var(--line-sec) solid var(--grey)}
+/* KI-Agent: abstrakter Ablauf in drei Schritten */
+.cs-sec .wg-eyebrow-next{margin-top:clamp(32px,3.6vw,56px)}
+.wg-agent{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,3vw,44px)}
+.wg-agent li{position:relative;display:flex;flex-direction:column;gap:14px;background:var(--white);border:1px solid var(--grey);border-radius:var(--radius);padding:clamp(16px,1.8vw,24px)}
+.wg-agent li.is-ai{background:var(--light-black);border-color:var(--light-black);color:var(--white)}
+.wg-agent li+li::before{content:"";position:absolute;left:calc(clamp(28px,3vw,44px) / -2);top:50%;width:14px;height:18px;transform:translate(-50%,-50%);background:var(--dark-yellow);clip-path:polygon(0 0,100% 50%,0 100%)}
+.wg-agent b{font-size:clamp(15px,1.2vw,18px);line-height:1.3}
+.cs-sec .wg-agent p{font-size:clamp(14px,1.05vw,16px);line-height:1.45;margin-top:auto}
+.wg-bars{display:grid;gap:9px;align-content:start;min-height:76px}
+.wg-bars i{height:10px;border-radius:5px;background:var(--grey)}
+.wg-bars.is-ok::after{content:"✓";display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--bright-yellow);color:var(--light-black);font-weight:700}
+.wg-chips{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start;min-height:76px}
+.wg-chips em{font-style:normal;font-size:13px;font-weight:700;line-height:1.3;padding:5px 10px;border-radius:999px;background:var(--bright-yellow);color:var(--light-black)}
+/* Vier Beobachtungen im 2×2-Raster */
+.wg-finds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,2.6vw,40px);margin-top:clamp(24px,3vw,44px)}
+.wg-finds h3{font-weight:700;font-size:clamp(17px,1.5vw,22px);line-height:1.3;margin-bottom:8px}
+.wg-finds p+p{margin-top:0}
+/* Echte Artefakte (Audit, Board); mobil seitlich scrollbar, damit der Text lesbar bleibt */
+.wg-art-scroll{overflow-x:auto;border:1px solid var(--grey);border-radius:var(--radius);background:var(--white)}
+.cs-sec .wg-art-scroll img{display:block;width:100%;height:auto;margin:0;border-radius:0}
+/* Ablauf alt / neu */
+.wg-tag{display:inline-block;background:var(--grey);border-radius:4px;padding:3px 9px;font-size:13px;font-weight:700;line-height:1.4}
+.wg-tag.is-new{background:var(--bright-yellow)}
+.cs-sec .wg-row-head{font-weight:700;margin:clamp(24px,3vw,40px) 0 14px;display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.wg-row{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.8vw,26px)}
+.wg-row li{display:flex;flex-direction:column}
+.cs-sec .wg-row li>p{font-size:clamp(14px,1.05vw,16px);line-height:1.45;margin-top:12px}
+.wg-row li>p b{display:block}
+.wg-screen{flex:1;display:grid;align-items:center;min-height:300px;padding:16px;border-radius:var(--radius);background:#C9CDD2}
+.is-extra .wg-screen{background:var(--bright-yellow)}
+.wg-modal{position:relative;background:var(--white);border-radius:6px;padding:34px 16px 16px;display:flex;flex-direction:column;gap:12px;box-shadow:0 4px 16px rgba(0,0,0,.16)}
+.cs-sec .wg-modal p{font-size:14px;line-height:1.5;margin:0}
+.cs-sec .wg-modal .wg-hint{font-size:13px;line-height:1.45}
+.wg-x{position:absolute;right:12px;top:6px;font-size:22px;line-height:1.2;color:var(--wg-navy)}
+.wg-btn{align-self:flex-end;background:var(--wg-red);color:var(--white);border-radius:5px;padding:8px 14px;font-size:14px;font-weight:700;line-height:1.3}
+.wg-btn.is-navy{background:var(--wg-navy)}
+.wg-field{border:1px solid #8A8A8A;border-radius:5px;padding:9px 12px;font-size:14px;color:#5C5C5C}
+.wg-field.is-filled{color:var(--light-black)}
+.wg-field.is-kept{display:flex;justify-content:space-between;gap:8px;background:#EDF7EF;border-color:#1E7B34}
+.wg-field.is-kept::after{content:"✓";color:#1E7B34;font-weight:700}
+.wg-acc{display:flex;justify-content:space-between;align-items:center;background:#EAF5FB;border-radius:4px;padding:8px 12px;font-size:14px}
+.wg-acc i{width:8px;height:8px;border:solid var(--wg-navy);border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+.wg-done{text-align:center}
+.wg-done svg{width:52px;align-self:center}
+.cs-sec .wg-done p{font-size:17px}
+.cs-sec .wg-done .wg-hint{font-size:14px}
+/* Navigation alt / neu */
+.wg-navs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.8vw,26px)}
+.wg-nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;min-height:68px;margin-top:10px;padding:14px;background:var(--white);border:1px solid var(--grey);border-radius:var(--radius);color:var(--wg-navy);font-size:15px}
+.wg-nav .wg-btn{align-self:center}
+.wg-user{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700}
+.cs-sec .wg-navs p{font-size:clamp(14px,1.05vw,16px);line-height:1.45;margin-top:10px}
+/* Ergebnis */
+.wg-result{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:center}
+.cs-darkbox .wg-num{font-weight:800;font-size:clamp(56px,8vw,120px);line-height:1;color:var(--bright-yellow);white-space:nowrap}
+.wg-num small{display:block;font-size:.2em;font-weight:700;margin-bottom:.3em}
+.cs-darkbox .wg-note{margin-top:1.2em;padding-left:16px;border-left:var(--line-sec) solid var(--bright-yellow);font-size:clamp(14px,1.05vw,16px)}
+.wg-learn{margin-top:clamp(28px,3.4vw,52px);padding-top:clamp(24px,2.6vw,40px);border-top:1px solid #4A4A4A}
+@media (max-width:1100px){
+  .wg-row,.wg-navs{grid-template-columns:minmax(0,1fr);gap:24px}
+  .wg-screen{min-height:0;padding:24px 20px}
+  .wg-modal{width:100%;max-width:340px;margin:0 auto}
+}
+@media (max-width:900px){
+  .wg-agenda,.wg-more dl{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:700px){
+  .wg-finds,.wg-result,.wg-agent{grid-template-columns:minmax(0,1fr)}
+  .wg-agent li+li::before{left:50%;top:-14px;transform:translate(-50%,-50%) rotate(90deg)}
+  .wg-bars,.wg-chips{min-height:0}
+  .cs-sec .wg-art-scroll img{width:620px;max-width:none}
+}

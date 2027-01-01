@@ -311,7 +311,7 @@ main:focus,main:focus-visible{outline:none;box-shadow:none}   /* Sprungziel – 
 
 /* ---------- Section-Überschriften ---------- */
 .sec-head{display:flex;justify-content:flex-end;align-items:center;gap:clamp(14px,1.4vw,22px);border-bottom:var(--line-sec) solid var(--bright-yellow);padding:0 calc((100vw - 100%) / 2 + clamp(12px,1.4vw,20px)) clamp(12px,1.2vw,18px) 0;margin:clamp(32px,4vw,64px) calc((100% - 100vw) / 2) clamp(18px,2vw,32px) 0}
-.sec-head h2{font-weight:700;font-size:clamp(24px,3.2vw,46px);line-height:1}
+.sec-head h2,.sec-head .sec-title{font-weight:700;font-size:clamp(24px,3.2vw,46px);line-height:1}
 
 /* Abstand "Neugierig?"-Box → "Visual & Brand Work" */
 .sec-head.sec-brand{margin-top:150px}
@@ -561,6 +561,7 @@ html[lang="de"] [data-only="en"],html[lang="en"] [data-only="de"]{display:none}
 .cs-sec p+p{margin-top:1em}
 .cs-sec a{text-underline-offset:3px}
 .cs-listhead{font-weight:700;margin-top:1em}
+h3.cs-listhead{font-size:clamp(15px,1.2vw,18px);line-height:1.6}   /* als echte Überschrift: Aussehen wie der Fließtext */
 .cs-list{padding-left:1.3em;margin:.4em 0 1em;font-size:clamp(15px,1.2vw,18px);line-height:1.6}
 .cs-list li::marker{color:var(--dark-yellow)}
 
@@ -571,7 +572,7 @@ html[lang="de"] [data-only="en"],html[lang="en"] [data-only="de"]{display:none}
 /* Drei Research-Themen: Desktop nebeneinander, darunter untereinander */
 .cs-themes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.4vw,20px);margin-top:clamp(20px,2.4vw,36px)}
 .cs-theme{border-radius:var(--radius);padding:clamp(18px,2vw,28px);color:var(--light-black)}
-.cs-theme h3{font-weight:700;font-size:clamp(17px,1.875vw,24px);line-height:1.3;margin-bottom:8px}   /* Desktop 24px, darunter kleiner als die Abschnittsüberschriften */
+.cs-theme h3,.cs-theme h4{font-weight:700;font-size:clamp(17px,1.875vw,24px);line-height:1.3;margin-bottom:8px}   /* Desktop 24px, darunter kleiner als die Abschnittsüberschriften */
 .cs-theme p{font-size:clamp(14px,1.1vw,17px)}
 .cs-theme-yellow{background:var(--bright-yellow)}
 .cs-theme-orange{background:var(--orange)}
@@ -690,6 +691,7 @@ html[lang="de"] [data-only="en"],html[lang="en"] [data-only="de"]{display:none}
 
 /* Challenge-Box direkt unter einer Abschnittsüberschrift */
 .sec-head+.cs-challenge{margin-top:0}
+.sec-head+.cs-challenge h2{line-height:1.3}
 /* mehr Luft, wenn direkt unter der Überschriften-Linie eine gezeichnete Linie folgt – sonst wirken beide wie eine */
 .sec-head:has(+ .projects > [data-scribble]:first-child),.sec-head:has(+ [data-scribble]){margin-bottom:clamp(40px,3.8vw,56px)}
 .cs-challenge h3{font-weight:700;font-size:clamp(18px,1.7vw,25px);line-height:1.3;margin-bottom:clamp(12px,1.2vw,18px)}
@@ -794,6 +796,7 @@ html[lang="de"] [data-only="en"],html[lang="en"] [data-only="de"]{display:none}
 .cs-pair>.cs-fig{margin:0}
 .cs-stats-3{grid-template-columns:repeat(3,minmax(0,1fr))}
 .cs-inputs{margin:clamp(24px,3vw,44px) 0}
+.cs-inputs h3.cs-eyebrow{font-size:clamp(15px,1.2vw,18px);line-height:1.6}   /* Zwischentitel als H3, Aussehen wie die übrigen Eyebrows */
 .cs-inputs .cs-stats{margin-top:clamp(12px,1.6vw,24px)}
 .cs-darkbox .cs-list li::marker{color:var(--bright-yellow)}
 ol.cs-list li::marker{font-weight:700;color:var(--light-black)}
@@ -855,7 +858,7 @@ ol.cs-list li::marker{font-weight:700;color:var(--light-black)}
 /* Review-Karten: untereinander, Beobachtung und Empfehlung nebeneinander */
 .cs-themes.cs-review{grid-template-columns:minmax(0,1fr)}
 .cs-review .cs-theme{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(16px,2.4vw,36px)}
-.cs-review .cs-theme-no,.cs-review h3{grid-column:1/-1}
+.cs-review .cs-theme-no,.cs-review h3,.cs-review h4{grid-column:1/-1}
 .cs-review .cs-theme p+p{margin-top:0}
 /* Review-Highlights ohne Karten: kein Hintergrund, kleines gelbes Dreieck vor dem Label */
 .cs-themes.cs-review{gap:clamp(28px,3.4vw,48px)}

@@ -1167,7 +1167,8 @@ ol.cs-list li::marker{font-weight:700;color:var(--light-black)}
 .wg-more-list dt{font-weight:700;font-size:clamp(15px,1.2vw,18px);margin-bottom:4px}
 .wg-more-list dd{font-size:clamp(14px,1.05vw,16px);line-height:1.55}
 /* Projektkopf innerhalb der Seite */
-.wg-proj{margin-top:clamp(72px,9vw,140px);padding-top:clamp(18px,2vw,28px);border-top:var(--line-sec) solid var(--bright-yellow)}
+.wg-proj{margin-top:clamp(72px,9vw,140px)}
+.sec-head+.wg-proj{margin-top:0}   /* Projekt 1 folgt direkt auf die Linie "Projekte 1–3" */
 .wg-proj-no{display:inline-block;background:var(--bright-yellow);border-radius:4px;padding:3px 10px;font-size:14px;font-weight:700}
 .wg-proj-top{display:flex;justify-content:space-between;align-items:center;gap:16px}
 .wg-back{font-size:14px;font-weight:700;padding:6px 0;text-decoration:none}
@@ -1258,7 +1259,6 @@ ol.cs-list li::marker{font-weight:700;color:var(--light-black)}
 .cs-darkbox .wg-num{font-weight:800;font-size:clamp(56px,8vw,120px);line-height:1;color:var(--bright-yellow);white-space:nowrap}
 .wg-num small{display:block;font-size:.2em;font-weight:700;margin-bottom:.3em}
 .cs-darkbox .wg-note{margin-top:1.2em;padding-left:16px;border-left:var(--line-sec) solid var(--bright-yellow);font-size:clamp(14px,1.05vw,16px)}
-.wg-learn{margin-top:clamp(28px,3.4vw,52px);padding-top:clamp(24px,2.6vw,40px);border-top:1px solid #4A4A4A}
 @media (max-width:1100px){
   .wg-row,.wg-navs{grid-template-columns:minmax(0,1fr);gap:24px}
   .wg-screen{min-height:0;padding:24px 20px}

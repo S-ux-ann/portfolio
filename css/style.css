@@ -253,6 +253,20 @@ main:focus,main:focus-visible{outline:none;box-shadow:none}   /* Sprungziel – 
 @media (prefers-reduced-motion:reduce){
   .rd-l{animation:none !important}
 }
+/* KI-Agent-Karte: Finding → Abgleich → Mensch. Alle Maße in cqw, damit die Grafik mit der Karte mitwächst. */
+.ai-tile{container-type:inline-size;background:var(--bright-yellow);color:var(--light-black)}
+.ai-stage{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:2cqw;padding:0 7cqw}
+.ai-card{display:flex;flex-direction:column;gap:.6cqw;width:64cqw;padding:2.6cqw 4cqw;border-radius:2.4cqw;background:var(--white);font-size:3.9cqw;line-height:1.3;box-shadow:0 1.2cqw 4cqw rgb(29 29 29/.14)}
+.ai-card b{font-size:4.3cqw;font-weight:700}
+.ai-dark{align-self:flex-end;background:var(--light-black);color:var(--white)}
+.ai-chips{display:flex;flex-direction:column;align-items:flex-start;gap:1.2cqw;margin-top:1cqw}
+.ai-chips em{font-style:normal;font-weight:700;font-size:3.7cqw;line-height:1.2;padding:.9cqw 3cqw;border-radius:99px;background:var(--bright-yellow);color:var(--light-black)}
+.ai-chips .is-diff{background:none;color:var(--white);box-shadow:inset 0 0 0 1px var(--white)}
+.ai-pop{animation-name:rd-pop;animation-fill-mode:none;transform-origin:0 50%}
+.ai-pop:nth-child(2){animation-delay:.45s}
+.ai-pop:nth-child(3){animation-delay:.9s}
+.ai-human{flex-direction:row;align-items:center;gap:2.4cqw;width:auto;align-self:flex-start;padding-block:1.8cqw}
+.ai-human::before{content:"✓"/"";display:grid;place-items:center;width:5.8cqw;height:5.8cqw;border-radius:50%;background:var(--bright-yellow);font-weight:700}
 .sm-wipe{position:absolute;top:0;left:0;width:100%;height:var(--ph);pointer-events:none}
 .sm-body{flex:1;display:flex;flex-direction:column;align-items:flex-start;padding:clamp(18px,2.2vw,32px) clamp(20px,2.4vw,36px)}
 .sm-body h3{font-size:clamp(20px,2vw,30px);font-weight:700;line-height:1.2;hyphens:auto;overflow-wrap:break-word}

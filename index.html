@@ -27,7 +27,7 @@
 <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
 <link rel="icon" href="favicon.ico?v=2" sizes="48x48">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="css/style.css?v=223">
+<link rel="stylesheet" href="css/style.css?v=224">
 <!-- Besucherstatistik: Umami (ohne Cookies), zählt nur auf susanngebert.com -->
 <script defer src="https://cloud.umami.is/script.js" data-website-id="f222214b-0634-4848-a78e-f9d0a3985930" data-domains="susanngebert.com"></script>
 </head>
@@ -121,25 +121,16 @@
       <button class="sm-btn sm-next" type="button"><span class="sr-only"><span data-only="de">Weiter</span><span data-only="en">Next</span></span></button>
     </div>
     <ul class="sm-track" aria-label="Projekte" data-i18n-aria="more.list">
-      <!-- 1 Nexio: App, hifi -->
-      <li class="sm-tile sm-tall">
-        <img class="sm-pic" src="images/nexio-outcome.jpg" width="1637" height="1125" loading="lazy" style="object-position:53% 50%" alt="Hand hält ein Smartphone mit dem Nexio-Onboarding-Screen „Flottenverwaltung leicht gemacht“" data-i18n-alt="sm.nexioApp">
-        <div class="sm-body">
-          <p class="sm-eyebrow">Nexio Fleet</p>
-          <h3><span data-only="de">Hi-Fi-Prototyp</span><span data-only="en">Hi-fi prototype</span></h3>
-          <a class="btn-view" href="cs-nexio.html" data-i18n="cta.view">Ansehen</a>
-        </div>
-      </li>
-      <!-- 2 ecomex: Website-Relaunch, live -->
+      <!-- 1 Wohnglueck.de: Registrierungsflow, live -->
       <li class="sm-tile sm-mid">
-        <img class="sm-pic" src="images/ecomex-relaunch-after.webp" width="1500" height="1200" loading="lazy" data-wipe="images/ecomex-relaunch-before.webp" alt="ecomex-Website auf einem Monitor: die alte Seite verwandelt sich Pixel für Pixel in die neue" data-i18n-alt="sm.ecomexWeb">
+        <img class="sm-pic" src="images/wohnglueck-tile.webp" width="1500" height="1200" loading="lazy" alt="Wohnglueck.de-Startseite auf einem Laptop" data-i18n-alt="wg.hero">
         <div class="sm-body">
-          <p class="sm-eyebrow">ecomex</p>
-          <h3><span data-only="de">Website-Relaunch</span><span data-only="en">Website relaunch</span></h3>
-          <a class="btn-view" href="ecomex.html" data-i18n="cta.view">Ansehen</a>
+          <p class="sm-eyebrow">Wohnglueck.de</p>
+          <h3><span data-only="de">Registrierungsflow</span><span data-only="en">Sign-up flow</span></h3>
+          <a class="btn-view" href="cs-wohnglueck.html" data-i18n="cta.view">Ansehen</a>
         </div>
       </li>
-      <!-- 3 Bewerbungsradar: eigene App, live. Animiert (CSS, .rd-anim): Flieger startet, Labels poppen auf, Lupen-Hand kreist.
+      <!-- 2 Bewerbungsradar: eigene App, live. Animiert (CSS, .rd-anim): Flieger startet, Labels poppen auf, Lupen-Hand kreist.
            Ebenen liegen exakt übereinander (Positionen in % der 1200 × 1500-Vorlage); läuft wie die Videos nur beim Hovern bzw. solange sichtbar. -->
       <li class="sm-tile sm-tall">
         <div class="sm-pic rd-anim" role="img" aria-label="Handy mit dem Reiter „Stellen“ des Bewerbungsradars: ein Papierflieger startet aus einer gezeichneten Hand, nacheinander erscheinen die Sprechblasen Finden, Ordnen, Belegen" data-i18n-aria="sm.radar">
@@ -155,11 +146,45 @@
         </div>
         <div class="sm-body">
           <p class="sm-eyebrow">Bewerbungsradar</p>
-          <h3><span data-only="de">Eigene App, live</span><span data-only="en">Own app, live</span></h3>
+          <h3><span data-only="de">Eigene App</span><span data-only="en">Own app</span></h3>
           <a class="btn-view" href="cs-bewerbungsradar.html" data-i18n="cta.view">Ansehen</a>
         </div>
       </li>
-      <!-- 4 Nebulite: Flow Startseite → Produkt (später Video) -->
+      <!-- 3 Wohnglueck.de: KI-Agent. Abstrakte Darstellung in HTML/CSS (.ai-tile), gleiches Beispiel wie in der Case Study, keine echte Oberfläche.
+           Klasse rd-anim: Die Ergebnisse poppen beim Hovern bzw. solange sichtbar nacheinander auf (wie beim Bewerbungsradar). -->
+      <li class="sm-tile sm-mid">
+        <div class="sm-pic rd-anim ai-tile" role="img" aria-label="Vereinfachte Darstellung des KI-Agenten: ein neues Finding wird mit bestehenden Findings abgeglichen, am Ende entscheidet ein Mensch" data-i18n-aria="sm.kiAgent">
+          <div class="ai-stage">
+            <div class="ai-card"><b><span data-only="de">Neues Finding</span><span data-only="en">New finding</span></b><span class="ai-txt"><span data-only="de">Zu wenig Kontrast am Button</span><span data-only="en">Low contrast on a button</span></span></div>
+            <div class="ai-card ai-dark"><b><span data-only="de">KI-Agent gleicht ab</span><span data-only="en">AI agent compares</span></b><span class="ai-chips"><em class="rd-l ai-pop"><span data-only="de">Gleiche Problemart</span><span data-only="en">Same type of problem</span></em><em class="rd-l ai-pop"><span data-only="de">Gleiche UI-Komponente</span><span data-only="en">Same UI component</span></em><em class="rd-l ai-pop is-diff"><span data-only="de">Anderer Bereich</span><span data-only="en">Different area</span></em></span></div>
+            <div class="ai-card ai-human"><b><span data-only="de">Mensch entscheidet</span><span data-only="en">Human decides</span></b></div>
+          </div>
+        </div>
+        <div class="sm-body">
+          <p class="sm-eyebrow">Wohnglueck.de</p>
+          <h3><span data-only="de">KI-Agent</span><span data-only="en">AI agent</span></h3>
+          <a class="btn-view" href="cs-wohnglueck.html#ki-agent" data-i18n="cta.view">Ansehen</a>
+        </div>
+      </li>
+      <!-- 4 Nexio: App, hifi -->
+      <li class="sm-tile sm-tall">
+        <img class="sm-pic" src="images/nexio-outcome.jpg" width="1637" height="1125" loading="lazy" style="object-position:53% 50%" alt="Hand hält ein Smartphone mit dem Nexio-Onboarding-Screen „Flottenverwaltung leicht gemacht“" data-i18n-alt="sm.nexioApp">
+        <div class="sm-body">
+          <p class="sm-eyebrow">Nexio Fleet</p>
+          <h3><span data-only="de">Hi-Fi-Prototyp</span><span data-only="en">Hi-fi prototype</span></h3>
+          <a class="btn-view" href="cs-nexio.html" data-i18n="cta.view">Ansehen</a>
+        </div>
+      </li>
+      <!-- 5 ecomex: Website-Relaunch, live -->
+      <li class="sm-tile sm-mid">
+        <img class="sm-pic" src="images/ecomex-relaunch-after.webp" width="1500" height="1200" loading="lazy" data-wipe="images/ecomex-relaunch-before.webp" alt="ecomex-Website auf einem Monitor: die alte Seite verwandelt sich Pixel für Pixel in die neue" data-i18n-alt="sm.ecomexWeb">
+        <div class="sm-body">
+          <p class="sm-eyebrow">ecomex</p>
+          <h3><span data-only="de">Website-Relaunch</span><span data-only="en">Website relaunch</span></h3>
+          <a class="btn-view" href="ecomex.html" data-i18n="cta.view">Ansehen</a>
+        </div>
+      </li>
+      <!-- 6 Nebulite: Flow Startseite → Produkt (später Video) -->
       <li class="sm-tile sm-wide">
         <video class="sm-pic" src="videos/nebulite-flow.mp4" poster="videos/nebulite-flow.webp" width="1280" height="816" muted loop playsinline preload="none" aria-label="Klick durch den neuen Nebulite-Shop: von der Startseite über die Kategorie zur Produktseite" data-i18n-aria="sm.nebuliteFlow"></video>
         <div class="sm-body">
@@ -168,7 +193,7 @@
           <a class="btn-view" href="cs-e-commerce.html" data-i18n="cta.view">Ansehen</a>
         </div>
       </li>
-      <!-- 5 GasolinaToday: Designsystem -->
+      <!-- 7 GasolinaToday: Designsystem -->
       <li class="sm-tile sm-mid">
         <img class="sm-pic" src="images/gasolina-style-tile.webp" width="2000" height="1153" loading="lazy" style="object-position:62% 50%" alt="Style Tile des GasolinaToday-Designsystems: Farben, Typografie, Buttons und Navigation" data-i18n-alt="sm.gasolinaDs">
         <div class="sm-body">
@@ -177,7 +202,7 @@
           <a class="btn-view" href="cs-mobile-app.html" data-i18n="cta.view">Ansehen</a>
         </div>
       </li>
-      <!-- 6 Nexio: Dashboard, Frühkonzept -->
+      <!-- 8 Nexio: Dashboard, Frühkonzept -->
       <li class="sm-tile sm-wide">
         <img class="sm-pic" src="images/nexio-dashboard-canvas.webp" width="1022" height="584" loading="lazy" alt="Frühes Dashboard-Konzept für Nexio: verknüpfte Frames und Flows im Prototyping-Tool" data-i18n-alt="sm.nexioDash">
         <div class="sm-body">
@@ -186,7 +211,7 @@
           <a class="btn-view" href="cs-nexio.html" data-i18n="cta.view">Ansehen</a>
         </div>
       </li>
-      <!-- 7 Airbnb: Papierprototyp (später Video) -->
+      <!-- 9 Airbnb: Papierprototyp (später Video) -->
       <li class="sm-tile sm-mid">
         <video class="sm-pic" src="videos/airbnb-paper.mp4" poster="videos/airbnb-paper.webp" width="1280" height="720" muted loop playsinline preload="none" style="object-position:58% 50%" aria-label="Test mit dem Papierprototyp des Airbnb-Dashboards: eine neue Ansicht wird über das Dashboard gelegt" data-i18n-aria="sm.airbnbPaper"></video>
         <div class="sm-body">
@@ -195,22 +220,13 @@
           <a class="btn-view" href="cs-dashboard.html" data-i18n="cta.view">Ansehen</a>
         </div>
       </li>
-      <!-- 8 ecomex: 60-Sekunden-Bewerbung (Funnel) -->
+      <!-- 10 ecomex: 60-Sekunden-Bewerbung (Funnel) -->
       <li class="sm-tile sm-tall">
         <video class="sm-pic" src="videos/ecomex-funnel.mp4" poster="videos/ecomex-funnel.webp" width="704" height="1590" muted loop playsinline preload="none" style="object-position:50% 66%" aria-label="Klickprototyp der 60-Sekunden-Bewerbung: Eigenschaften wählen, Danke-Seite, Termin buchen" data-i18n-aria="sm.ecomexFunnel"></video>
         <div class="sm-body">
           <p class="sm-eyebrow">ecomex</p>
           <h3><span data-only="de">Bewerbungs&shy;funnel</span><span data-only="en">Application funnel</span></h3>
           <a class="btn-view" href="ecomex.html" data-i18n="cta.view">Ansehen</a>
-        </div>
-      </li>
-      <!-- 9 Nebulite: vorher / nachher -->
-      <li class="sm-tile sm-mid">
-        <img class="sm-pic" src="images/nebulite-product-page.webp" width="1498" height="989" loading="lazy" alt="Nebulite-Produktseite vorher und nachher auf je zwei Laptops" data-i18n-alt="sm.nebuliteBA">
-        <div class="sm-body">
-          <p class="sm-eyebrow">Nebulite Collection</p>
-          <h3><span data-only="de">Vorher-Nachher</span><span data-only="en">Before &amp; after</span></h3>
-          <a class="btn-view" href="cs-e-commerce.html" data-i18n="cta.view">Ansehen</a>
         </div>
       </li>
     </ul>
@@ -356,7 +372,7 @@
   </nav>
 </div>
 
-<script src="js/i18n.js?v=214"></script>
+<script src="js/i18n.js?v=215"></script>
 <script src="js/main.js?v=151"></script>
 <script src="js/hero-heatmap.js?v=16"></script>
 <script src="js/scroll-intro.js?v=25"></script>

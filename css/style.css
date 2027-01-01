@@ -1125,6 +1125,9 @@ ol.cs-list li::marker{font-weight:700;color:var(--light-black)}
    WOHNGLUECK.DE (cs-wohnglueck.html) – nachgebaute Screens im Code, nur Beispieldaten
    ========================================================= */
 .cs-wg{--wg-red:#D9004C;--wg-navy:#123F63}
+/* Lange Eyebrows laufen auf dem Handy über zwei Zeilen: Dreieck bleibt ganz und auf Höhe der ersten Zeile */
+.cs-wg .cs-eyebrow{align-items:flex-start;line-height:1.45}
+.cs-wg .cs-eyebrow::before{flex:none;margin-top:calc((1.45em - 12px)/2)}
 /* Inhalt der Seite: links Überschrift, rechts die drei Projekte untereinander */
 .wg-toc{padding-top:clamp(48px,6vw,96px)}
 .wg-toc-in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,2vw,32px);align-items:start}

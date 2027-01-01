@@ -27,7 +27,7 @@
 <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
 <link rel="icon" href="favicon.ico?v=2" sizes="48x48">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="css/style.css?v=220">
+<link rel="stylesheet" href="css/style.css?v=221">
 <!-- Besucherstatistik: Umami (ohne Cookies), zählt nur auf susanngebert.com -->
 <script defer src="https://cloud.umami.is/script.js" data-website-id="f222214b-0634-4848-a78e-f9d0a3985930" data-domains="susanngebert.com"></script>
 </head>
@@ -377,7 +377,7 @@
   <div class="wrap">
     <header class="wg-proj" id="ki-agent">
       <div class="wg-proj-top"><p class="wg-proj-no"><span data-only="de">Projekt 2</span><span data-only="en">Project 2</span></p><a class="wg-back" href="#projekte"><span data-only="de">↑ Projektauswahl</span><span data-only="en">↑ Project selection</span></a></div>
-      <h2><span data-only="de">KI-Agent: UX-Findings einheitlich bewerten</span><span data-only="en">AI agent: Rating UX findings consistently</span></h2>
+      <h2><span data-only="de">KI-Agent: Von UX-Fachwissen zur KI-gestützten Bewertungslogik</span><span data-only="en">AI agent: From UX expertise to AI-supported rating logic</span></h2>
       <p class="wg-proj-sub" data-only="de">Gebaut in Langdock, gedacht für die tägliche Arbeit im Team.</p>
       <p class="wg-proj-sub" data-only="en">Built in Langdock, designed for everyday work in the team.</p>
     </header>
@@ -385,30 +385,66 @@
   <div class="cs-col">
     <section class="cs-sec wg-first">
       <h3 class="cs-eyebrow"><span data-only="de">Der Auslöser</span><span data-only="en">The trigger</span></h3>
-      <p data-only="de">Am Anfang stand eine Tabelle, die ich als Vorlage für das Team erstellt hatte. Zuerst habe ich dort meine eigenen Findings eingetragen, später kamen Kolleg:innen dazu. Damit wuchsen auch die Probleme: Es gab Dubletten, und jede Person bewertete etwas anders.</p>
-      <p data-only="de">So entstand meine Idee, die Arbeit mit einem Agenten einheitlicher und effizienter zu machen. In Langdock habe ich ihn so aufgebaut, dass er neue Findings mit der Tabelle abgleicht, sie UX-Prinzipien und Heuristiken zuordnet, den Schweregrad einschätzt und Maßnahmen vorschlägt.</p>
-      <p data-only="en">It started with a table I had created as a template for the team. At first I entered my own findings, later colleagues added theirs. The problems grew with it: there were duplicates, and everyone rated things a little differently.</p>
-      <p data-only="en">That gave me the idea of using an agent to make the work more consistent and efficient. I set it up in Langdock so that it compares new findings with the table, maps them to UX principles and heuristics, estimates their severity and suggests measures.</p>
+      <p data-only="de">Am Anfang stand eine Tabelle, die ich als Vorlage für das Team erstellt hatte. Zuerst habe ich dort meine eigenen Findings eingetragen, später kamen Kolleg:innen dazu. Damit wuchsen auch die Probleme: Es gab Dubletten, und jede Person bewertete etwas anders. So entstand meine Idee, die Arbeit mit einem KI-Agenten einheitlicher und effizienter zu machen.</p>
+      <p data-only="en">It started with a table I had created as a template for the team. At first I entered my own findings, later colleagues added theirs. The problems grew with it: there were duplicates, and everyone rated things a little differently. That gave me the idea of using an AI agent to make the work more consistent and efficient.</p>
+
+      <h3 class="cs-eyebrow wg-eyebrow-next"><span data-only="de">Die Entwicklung</span><span data-only="en">The development</span></h3>
+      <p data-only="de">Für die Entwicklung des Agenten erarbeitete ich zunächst mithilfe eines Sprachmodells in Langdock eine Roadmap, die ich schrittweise umsetzte.</p>
+      <p data-only="de">Als fachliche Grundlage dienten die zehn Usability-Heuristiken nach Jakob Nielsen, ergänzende UX- und Gestaltprinzipien sowie unsere bestehende Finding-Tabelle. Die Severity-Bewertung nach Nielsen passte ich an die Anforderungen unseres Produkts an – unter Berücksichtigung der Auswirkungen auf Nutzende, gestalterischer Aspekte, geschäftlicher Relevanz und digitaler Barrierefreiheit.</p>
+      <p data-only="de">In mehreren Iterationen verglich ich die Ergebnisse des Agenten mit bestehenden menschlichen Bewertungen, überprüfte wiederkehrende Findings und präzisierte die Entscheidungskriterien. Ziel war es nicht, menschliche Entscheidungen zu ersetzen, sondern eine fundierte und möglichst konsistente Grundlage dafür zu schaffen.</p>
+      <p data-only="en">To develop the agent, I first worked out a roadmap with the help of a language model in Langdock and then implemented it step by step.</p>
+      <p data-only="en">The foundation was Jakob Nielsen’s ten usability heuristics, additional UX and Gestalt principles and our existing table of findings. I adapted Nielsen’s severity rating to the needs of our product, taking into account the effects on users, design aspects, business relevance and digital accessibility.</p>
+      <p data-only="en">Over several iterations, I compared the agent’s results with existing human ratings, reviewed recurring findings and refined the decision criteria. The aim was not to replace human decisions, but to give them a sound and, as far as possible, consistent basis.</p>
 
       <figure class="cs-fig">
-        <ol class="wg-agent">
-          <li><b><span data-only="de">Beobachtung</span><span data-only="en">Observation</span></b><span class="wg-bars" aria-hidden="true"><i style="width:90%"></i><i style="width:75%"></i><i style="width:82%"></i><i style="width:48%"></i></span><p><span data-only="de">Aus Test, Audit oder Alltag</span><span data-only="en">From a test, an audit or daily work</span></p></li>
-          <li class="is-ai"><b><span data-only="de">Vorschlag des Agenten</span><span data-only="en">Suggestion by the agent</span></b><span class="wg-chips"><em><span data-only="de">Dublette?</span><span data-only="en">Duplicate?</span></em><em><span data-only="de">Prinzip</span><span data-only="en">Principle</span></em><em><span data-only="de">Schweregrad</span><span data-only="en">Severity</span></em><em><span data-only="de">Maßnahme</span><span data-only="en">Measure</span></em></span><p><span data-only="de">Immer nach demselben Maßstab</span><span data-only="en">Always by the same standard</span></p></li>
-          <li><b><span data-only="de">Entscheidung im Team</span><span data-only="en">Decision by the team</span></b><span class="wg-bars is-ok" aria-hidden="true"><i style="width:82%"></i><i style="width:64%"></i></span><p><span data-only="de">Prüfen, anpassen, selbst eintragen</span><span data-only="en">Review, adjust, enter it yourself</span></p></li>
-        </ol>
-        <figcaption><span data-only="de">Abstrakte Darstellung des Ablaufs.</span><span data-only="en">Abstract illustration of the process.</span></figcaption>
+        <div class="wg-logic">
+          <div class="wg-panel">
+          <h4>Severity Assessment</h4>
+          <p class="wg-panel-sub"><span data-only="de">Nach Nielsen, angepasst an den Produktkontext</span><span data-only="en">Based on Nielsen, adapted to the product context</span></p>
+          <dl class="wg-crit">
+            <div><dt><span data-only="de">Häufigkeit</span><span data-only="en">Frequency</span></dt><dd><span data-only="de">Wie oft tritt das Problem auf?</span><span data-only="en">How often does the problem occur?</span></dd></div>
+            <div><dt><span data-only="de">Aufgabenerfüllung</span><span data-only="en">Task completion</span></dt><dd><span data-only="de">Werden Nutzende am Erreichen ihres Ziels gehindert?</span><span data-only="en">Does it keep users from reaching their goal?</span></dd></div>
+            <div><dt><span data-only="de">User Impact</span><span data-only="en">User impact</span></dt><dd><span data-only="de">Welche Auswirkungen hat das Problem auf Nutzende?</span><span data-only="en">How does the problem affect users?</span></dd></div>
+            <div><dt><span data-only="de">Design Impact</span><span data-only="en">Design impact</span></dt><dd><span data-only="de">Welche gestalterischen Auswirkungen entstehen?</span><span data-only="en">How does it affect the design?</span></dd></div>
+            <div><dt><span data-only="de">Business Impact</span><span data-only="en">Business impact</span></dt><dd><span data-only="de">Welche geschäftliche Relevanz hat das Problem?</span><span data-only="en">How relevant is the problem to the business?</span></dd></div>
+            <div><dt><span data-only="de">Accessibility</span><span data-only="en">Accessibility</span></dt><dd><span data-only="de">Welche Anforderungen an die Barrierefreiheit sind betroffen?</span><span data-only="en">Which accessibility requirements are affected?</span></dd></div>
+          </dl>
+          <p class="wg-panel-out"><span data-only="de">KI-gestützte Severity-Einstufung</span><span data-only="en">AI-supported severity rating</span></p>
+          </div>
+          <div class="wg-panel">
+          <h4>Duplicate Detection</h4>
+          <p class="wg-panel-sub"><span data-only="de">Abgleich mit der bestehenden Finding-Datenbank</span><span data-only="en">Comparison with the existing findings database</span></p>
+          <p class="wg-panel-step"><span data-only="de">Was wird verglichen?</span><span data-only="en">What is compared?</span></p>
+          <ul class="wg-ticks"><li><span data-only="de">Art des Problems</span><span data-only="en">Type of problem</span></li><li><span data-only="de">Betroffener Website-Bereich</span><span data-only="en">Affected area of the website</span></li><li><span data-only="de">Betroffene UI-Komponente</span><span data-only="en">Affected UI component</span></li></ul>
+          <p class="wg-panel-step"><span data-only="de">Was kann dabei herauskommen?</span><span data-only="en">What are the possible results?</span></p>
+          <dl class="wg-crit">
+            <div><dt><span data-only="de">Neues Finding</span><span data-only="en">New finding</span></dt><dd><span data-only="de">Eigenständiges Problem dokumentieren</span><span data-only="en">Document it as a separate problem</span></dd></div>
+            <div><dt><span data-only="de">Ähnliches Finding</span><span data-only="en">Similar finding</span></dt><dd><span data-only="de">Bestehenden Eintrag ergänzen oder separat erfassen</span><span data-only="en">Extend the existing entry or record it separately</span></dd></div>
+            <div><dt><span data-only="de">Duplikat</span><span data-only="en">Duplicate</span></dt><dd><span data-only="de">Doppelte Erfassung vermeiden</span><span data-only="en">Avoid recording it twice</span></dd></div>
+          </dl>
+          <p class="wg-panel-out"><span data-only="de">KI-gestützter Hinweis auf Dubletten</span><span data-only="en">AI-supported duplicate alert</span></p>
+          </div>
+          <p class="wg-human"><span data-only="de"><b>Finale Entscheidung durch den Menschen</b> Fachlich prüfen, anpassen, dokumentieren</span><span data-only="en"><b>Final decision by a human</b> Review, adjust, document</span></p>
+        </div>
+        <figcaption><span data-only="de">Vereinfachte Darstellung der Bewertungslogik.</span><span data-only="en">Simplified illustration of the rating logic.</span></figcaption>
       </figure>
 
-      <p data-only="de"><b>Nachjustieren gehörte dazu.</b> Ein Produktmanager und ich haben die Ergebnisse geprüft. Vor allem der Schweregrad brauchte mehrere Durchläufe, bis die Einschätzung verlässlich war.</p>
-      <p data-only="en"><b>Fine-tuning was part of the job.</b> A product manager and I reviewed the results. Severity in particular took several rounds until the ratings were reliable.</p>
-      <p data-only="de"><b>Die Entscheidung bleibt beim Menschen.</b> Wer den Agenten nutzt, prüft seine Vorschläge und trägt sie selbst in die Liste ein.</p>
-      <p data-only="en"><b>The decision stays with people.</b> Whoever uses the agent reviews its suggestions and enters them into the list themselves.</p>
+      <h4 class="wg-row-head"><span class="wg-tag"><span data-only="de">Beispiel</span><span data-only="en">Example</span></span> <span data-only="de">Dasselbe Problem an zwei Stellen</span><span data-only="en">The same problem in two places</span></h4>
+      <figure class="cs-fig">
+        <ol class="wg-agent wg-case">
+          <li><b><span data-only="de">Neu gemeldetes Finding</span><span data-only="en">Newly reported finding</span></b><p><span data-only="de">Unzureichender Kontrast eines sekundären Buttons</span><span data-only="en">Insufficient contrast of a secondary button</span></p><p class="is-end"><span data-only="de">Bereich: Nutzerprofil</span><span data-only="en">Area: user profile</span></p></li>
+          <li class="is-ai"><b><span data-only="de">Abgleich mit bestehendem Finding</span><span data-only="en">Comparison with an existing finding</span></b><span class="wg-chips"><em><span data-only="de">Gleiche Problemart</span><span data-only="en">Same type of problem</span></em><em><span data-only="de">Gleiche UI-Komponente</span><span data-only="en">Same UI component</span></em><em class="is-diff"><span data-only="de">Anderer Bereich</span><span data-only="en">Different area</span></em></span><p class="is-end"><span data-only="de">Bereich dort: Registrierung</span><span data-only="en">Area there: sign-up</span></p></li>
+          <li><b><span data-only="de">KI-Empfehlung</span><span data-only="en">AI recommendation</span></b><p><span data-only="de">Bestehendes Finding überprüfen und gegebenenfalls um den zusätzlichen Bereich ergänzen</span><span data-only="en">Review the existing finding and add the additional area if necessary</span></p></li>
+        </ol>
+        <figcaption><span data-only="de">Illustratives Beispiel, keine originalen Unternehmensdaten.</span><span data-only="en">Illustrative example, no original company data.</span></figcaption>
+      </figure>
 
-      <h3 class="cs-eyebrow wg-eyebrow-next"><span data-only="de">Ergebnis</span><span data-only="en">Outcome</span></h3>
-      <p data-only="de">Aus einer rein manuell gepflegten Tabelle wurde ein einheitlicher Ablauf: Der Agent weist auf mögliche Dubletten hin und bewertet jedes Finding nach demselben Maßstab.</p>
-      <p data-only="de">Hauptsächlich habe ich selbst damit gearbeitet, da UX-Qualität mein Schwerpunkt war. Der Agent stand aber auch dem Produktmanagement offen und wurde von mehreren im Team genutzt. Als nächster Schritt war geplant, das Eintragen nach einer Testphase vollständig zu automatisieren.</p>
-      <p data-only="en">A table maintained entirely by hand became a consistent process: the agent points out possible duplicates and rates every finding by the same standard.</p>
-      <p data-only="en">I was its main user, as UX quality was my focus. The agent was also open to product management, and several people on the team used it. The next step planned was to fully automate the entries after a trial period.</p>
+      <p class="cs-eyebrow wg-eyebrow-next"><span data-only="de">Ergebnis</span><span data-only="en">Outcome</span></p>
+      <h3><span data-only="de">Vom einzelnen Finding zur gemeinsamen Arbeitsgrundlage</span><span data-only="en">From a single finding to a shared working basis</span></h3>
+      <p data-only="de">Die Finding-Tabelle entwickelte sich zu einer zentralen Arbeitsgrundlage für die Dokumentation, Bewertung und Priorisierung von UX-Problemen. Durch die direkte Verknüpfung der Findings mit den jeweiligen Jira-Tickets blieb der Bearbeitungsstand nachvollziehbar.</p>
+      <p data-only="de">Auch über die ursprüngliche Evaluation hinaus nutzten Kolleg:innen die Tabelle als Grundlage für weitere Projekte. Der KI-Agent unterstützte diesen Prozess und wurde auch eigenständig von Kolleg:innen aus dem Produktmanagement eingesetzt.</p>
+      <p data-only="en">The table of findings developed into a central working basis for documenting, rating and prioritising UX problems. Because the findings were linked directly to their Jira tickets, progress remained easy to follow.</p>
+      <p data-only="en">Beyond the original evaluation, colleagues also used the table as a basis for other projects. The AI agent supported this process and was also used independently by colleagues from product management.</p>
     </section>
   </div>
 

@@ -1181,11 +1181,28 @@ ol.cs-list li::marker{font-weight:700;color:var(--light-black)}
 .wg-agent li+li::before{content:"";position:absolute;left:calc(clamp(28px,3vw,44px) / -2);top:50%;width:14px;height:18px;transform:translate(-50%,-50%);background:var(--dark-yellow);clip-path:polygon(0 0,100% 50%,0 100%)}
 .wg-agent b{font-size:clamp(15px,1.2vw,18px);line-height:1.3}
 .cs-sec .wg-agent p{font-size:clamp(14px,1.05vw,16px);line-height:1.45;margin-top:auto}
-.wg-bars{display:grid;gap:9px;align-content:start;min-height:76px}
-.wg-bars i{height:10px;border-radius:5px;background:var(--grey)}
-.wg-bars.is-ok::after{content:"✓";display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--bright-yellow);color:var(--light-black);font-weight:700}
 .wg-chips{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start;min-height:76px}
 .wg-chips em{font-style:normal;font-size:13px;font-weight:700;line-height:1.3;padding:5px 10px;border-radius:999px;background:var(--bright-yellow);color:var(--light-black)}
+.wg-chips em.is-diff{background:none;box-shadow:inset 0 0 0 1px var(--white);color:var(--white)}
+.cs-sec .wg-case p{margin-top:0}
+.cs-sec .wg-case p.is-end{margin-top:auto}
+.cs-sec h4.wg-row-head{font-size:clamp(15px,1.2vw,18px);line-height:1.6;margin-top:clamp(32px,3.6vw,56px)}
+/* KI-Agent: Bewertungslogik in zwei gleichwertigen Bereichen, darunter die gemeinsame Entscheidung */
+.wg-logic{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.8vw,26px)}
+.wg-panel{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--grey);border-radius:var(--radius);padding:clamp(16px,1.8vw,24px)}
+.wg-panel h4{font-weight:700;font-size:clamp(17px,1.5vw,22px);line-height:1.3}
+.cs-sec .wg-logic p{font-size:clamp(14px,1.05vw,16px);line-height:1.45;margin-top:0}
+.cs-sec .wg-logic .wg-panel-sub{margin:4px 0 18px;color:#5C5C5C}
+.cs-sec .wg-logic .wg-panel-step{font-weight:700;margin-bottom:8px}
+.wg-crit{display:grid;gap:12px;margin-bottom:20px;font-size:clamp(14px,1.05vw,16px);line-height:1.45}
+.wg-crit dt{font-weight:700}
+.wg-ticks{list-style:none;display:grid;gap:6px;margin-bottom:20px;font-size:clamp(14px,1.05vw,16px);line-height:1.45}
+.wg-ticks li{display:flex;gap:10px}
+.wg-ticks li::before{content:"";flex:none;width:7px;height:7px;margin-top:.5em;border-radius:50%;background:var(--light-black)}
+.cs-sec .wg-logic .wg-panel-out{margin-top:auto;padding:12px 16px;border-radius:6px;background:var(--light-black);color:var(--white);font-weight:700}
+.cs-sec .wg-logic .wg-human{grid-column:1/-1;display:flex;align-items:center;gap:14px;padding:clamp(14px,1.4vw,20px) clamp(16px,1.8vw,24px);background:var(--white);border:1px solid var(--grey);border-radius:var(--radius)}
+.wg-human::before{content:"✓"/"";flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--bright-yellow);font-weight:700}
+.wg-human b{display:block}
 /* Vier Beobachtungen im 2×2-Raster */
 .wg-finds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,2.6vw,40px);margin-top:clamp(24px,3vw,44px)}
 .wg-finds h4{font-weight:700;font-size:clamp(17px,1.5vw,22px);line-height:1.3;margin-bottom:8px}
@@ -1245,12 +1262,13 @@ ol.cs-list li::marker{font-weight:700;color:var(--light-black)}
   .wg-modal{width:100%;max-width:340px;margin:0 auto}
 }
 @media (max-width:900px){
-  .wg-toc-in,.wg-more-list{grid-template-columns:minmax(0,1fr)}
+  .wg-toc-in,.wg-more-list,.wg-agent{grid-template-columns:minmax(0,1fr)}
+  .wg-agent li+li::before{left:50%;top:-14px;transform:translate(-50%,-50%) rotate(90deg)}
+  .wg-chips{min-height:0}
 }
 @media (max-width:700px){
-  .wg-finds,.wg-result,.wg-agent{grid-template-columns:minmax(0,1fr)}
-  .wg-agent li+li::before{left:50%;top:-14px;transform:translate(-50%,-50%) rotate(90deg)}
-  .wg-bars,.wg-chips{min-height:0}
+  .wg-finds,.wg-result{grid-template-columns:minmax(0,1fr)}
+  .wg-logic{grid-template-columns:minmax(0,1fr)}
 }
 /* Recherche-Film (js/research-film.js): feste Bühne, wird als Ganzes skaliert */
 .rf{position:relative;margin-top:clamp(28px,3vw,48px)}

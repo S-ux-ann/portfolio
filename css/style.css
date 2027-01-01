@@ -1125,21 +1125,35 @@ ol.cs-list li::marker{font-weight:700;color:var(--light-black)}
    WOHNGLUECK.DE (cs-wohnglueck.html) – nachgebaute Screens im Code, nur Beispieldaten
    ========================================================= */
 .cs-wg{--wg-red:#D9004C;--wg-navy:#123F63}
-/* Agenda: Sprungmarken zu den drei Projekten */
-.wg-agenda{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.4vw,20px);margin-top:clamp(28px,3vw,48px)}
+/* Inhalt der Seite: links Überschrift, rechts die drei Projekte untereinander */
+.wg-toc{padding-top:clamp(48px,6vw,96px)}
+.wg-toc-in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,2vw,32px);align-items:start}
+.wg-toc h2{font-weight:700;font-size:clamp(24px,2.5vw,36px);line-height:1.25}
+.wg-toc p{font-size:clamp(15px,1.2vw,18px);line-height:1.6;margin-top:10px}
+.wg-agenda{display:grid;gap:clamp(10px,1vw,14px)}
 .wg-agenda a{display:flex;align-items:flex-start;gap:14px;padding:clamp(16px,1.6vw,24px);border-radius:var(--radius);background:var(--light-black);color:var(--white);text-decoration:none;transition:background .2s}
 .wg-agenda a:hover{background:#333}
-.wg-ag-no{font-weight:800;font-size:clamp(30px,2.8vw,42px);line-height:1;color:var(--bright-yellow)}
+.wg-ag-no{min-width:.65em;font-weight:800;font-size:clamp(30px,2.8vw,42px);line-height:1;color:var(--bright-yellow)}
 .wg-ag-txt{flex:1;font-size:clamp(14px,1.05vw,16px);line-height:1.45}
 .wg-ag-txt b{display:block;font-size:clamp(17px,1.4vw,20px);line-height:1.3;margin-bottom:4px}
 .wg-ag-arrow{color:var(--bright-yellow);font-weight:700;transition:transform .2s}
 .wg-agenda a:hover .wg-ag-arrow{transform:translateY(4px)}
-/* Weitere Tätigkeiten */
-.wg-more{margin-top:clamp(28px,3vw,48px)}
-.wg-more h2{font-weight:700;font-size:clamp(18px,1.7vw,25px);margin-bottom:clamp(14px,1.4vw,20px)}
-.wg-more dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,2.4vw,36px) clamp(16px,2vw,32px)}
-.wg-more dt{font-weight:700;font-size:clamp(15px,1.2vw,18px);margin-bottom:4px}
-.wg-more dd{font-size:clamp(14px,1.05vw,16px);line-height:1.55}
+/* Angaben und Kennzahlen teilen sich ein Raster aus vier Spalten, Rolle nimmt zwei davon ein */
+.wg-facts,.wg-kpis{column-gap:clamp(20px,2vw,32px)}
+.wg-facts>div:first-child{grid-column:span 2}
+.wg-facts>div:first-child dd{max-width:46ch}
+/* Kennzahlenleiste im Abschnitt "Mein Beitrag": offen wie .rd-stats, dunkle Zahlen (Gelb hat auf hellem Grund zu wenig Kontrast) */
+.wg-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,2vw,32px);margin-bottom:clamp(32px,4vw,60px)}
+.wg-kpis dt{font-weight:800;font-size:clamp(32px,3.6vw,52px);line-height:1;white-space:nowrap}
+.wg-kpis small{font-size:clamp(14px,1.05vw,16px);font-weight:700}
+.wg-kpis dd{margin-top:8px;font-size:clamp(14px,1.05vw,16px);line-height:1.5}
+@media (max-width:1024px){.wg-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Beitrag zur Produktqualität: graues Band mit Kennzahlen und Erklärung dazu */
+.wg-more{padding-top:clamp(40px,5vw,80px)}
+.wg-more h2{font-weight:700;font-size:clamp(24px,2.5vw,36px);line-height:1.25;margin-bottom:clamp(22px,2.4vw,36px)}
+.wg-more-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,2.4vw,36px) clamp(20px,2vw,32px)}
+.wg-more-list dt{font-weight:700;font-size:clamp(15px,1.2vw,18px);margin-bottom:4px}
+.wg-more-list dd{font-size:clamp(14px,1.05vw,16px);line-height:1.55}
 /* Projektkopf innerhalb der Seite */
 .wg-proj{margin-top:clamp(72px,9vw,140px);padding-top:clamp(18px,2vw,28px);border-top:var(--line-sec) solid var(--bright-yellow)}
 .wg-proj-no{display:inline-block;background:var(--bright-yellow);border-radius:4px;padding:3px 10px;font-size:14px;font-weight:700}
@@ -1222,7 +1236,7 @@ ol.cs-list li::marker{font-weight:700;color:var(--light-black)}
   .wg-modal{width:100%;max-width:340px;margin:0 auto}
 }
 @media (max-width:900px){
-  .wg-agenda,.wg-more dl{grid-template-columns:minmax(0,1fr)}
+  .wg-toc-in,.wg-more-list{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:700px){
   .wg-finds,.wg-result,.wg-agent{grid-template-columns:minmax(0,1fr)}
